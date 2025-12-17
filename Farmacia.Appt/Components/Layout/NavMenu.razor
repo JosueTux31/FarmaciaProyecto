@@ -1,37 +1,79 @@
-﻿<div class="top-row ps-3 navbar navbar-dark">
-    <div class="container-fluid">
-        <a class="navbar-brand" href="">Farmacia.Appt</a>
-    </div>
-</div>
+﻿@using Microsoft.AspNetCore.Components.Authorization
+@using Farmacia.Appt.Auth
+@inject AuthenticationStateProvider AuthProvider
+@inject NavigationManager Nav
 
-<input type="checkbox" title="Navigation menu" class="navbar-toggler" />
+<AuthorizeView>
+    <Authorized>
+        <nav class="ultra-nav sticky-top">
+            <div class="container d-flex align-items-center justify-content-between">
 
-<div class="nav-scrollable" onclick="document.querySelector('.navbar-toggler').click()">
-    <nav class="flex-column">
-        <div class="nav-item px-3">
-            <NavLink class="nav-link" href="" Match="NavLinkMatch.All">
-                <span class="bi bi-house-door-fill-nav-menu" aria-hidden="true"></span> Home
-            </NavLink>
-        </div>
-        <div class="nav-item px-3">
-            <NavLink class="nav-link" href="counter">
-                <span class="bi bi-plus-square-fill-nav-menu" aria-hidden="true"></span> Counter
-            </NavLink>
-        </div>
-        <div class="nav-item px-3">
-            <NavLink class="nav-link" href="weather">
-                <span class="bi bi-list-nested-nav-menu" aria-hidden="true"></span> Weather
-            </NavLink>
-        </div>
-        <div class="nav-item px-3">
-            <NavLink class="nav-link" href="medicamentos">
-                <span class="bi bi-list-ul" aria-hidden="true"></span> Medicamentos
-            </NavLink>
-        </div>
-        <div class="nav-item px-3">
-            <NavLink class="nav-link" href="clientes">
-                <span class="bi bi-people-fill" aria-hidden="true"></span> Clientes
-            </NavLink>
-        </div>
-    </nav>
-</div>s
+                <a class="brand-logo" href="">
+                    <i class="bi bi-capsule-pill me-2"></i>
+                    Farmacia<span class="highlight">Appt</span>
+                </a>
+
+                <button class="mobile-toggler d-lg-none" @onclick="ToggleNavMenu">
+                    <i class="bi bi-list"></i>
+                </button>
+
+                <div class="@NavMenuCssClass nav-links-container d-lg-flex align-items-center">
+
+                    <NavLink class="nav-item-modern" href="" Match="NavLinkMatch.All">
+                        <span class="icon"><i class="bi bi-house-door"></i></span>
+                        <span class="text">Inicio</span>
+                    </NavLink>
+
+                    <NavLink class="nav-item-modern" href="medicamentos">
+                        <span class="icon"><i class="bi bi-capsule"></i></span>
+                        <span class="text">Medicamentos</span>
+                    </NavLink>
+
+                    <NavLink class="nav-item-modern" href="clientes">
+                        <span class="icon"><i class="bi bi-people"></i></span>
+                        <span class="text">Clientes</span>
+                    </NavLink>
+
+                    <button class="btn-neon-logout ms-lg-5" @onclick="CerrarSesion">
+                        Salir
+                    </button>
+                </div>
+
+            </div>
+
+            @if (!collapseNavMenu)
+            {
+                <div class="mobile-menu-overlay d-lg-none">
+                    <NavLink class="mobile-link" href="" @onclick="CollapseNavMenu">Inicio</NavLink>
+                    <NavLink class="mobile-link" href="medicamentos" @onclick="CollapseNavMenu">Medicamentos</NavLink>
+                    <NavLink class="mobile-link" href="clientes" @onclick="CollapseNavMenu">Clientes</NavLink>
+                    <button class="btn-neon-logout mt-4 w-100" @onclick="CerrarSesion">Salir</button>
+                </div>
+            }
+        </nav>
+    </Authorized>
+</AuthorizeView>
+
+@code {
+    private bool collapseNavMenu = true;
+    private string? NavMenuCssClass => collapseNavMenu ? "d-none" : "";
+
+    private void ToggleNavMenu()
+    {
+        collapseNavMenu = !collapseNavMenu;
+    }
+
+    private void CollapseNavMenu()
+    {
+        collapseNavMenu = true;
+    }
+
+    private void CerrarSesion()
+    {
+        if (AuthProvider is SimpleAuthStateProvider auth)
+        {
+            auth.Salir();
+            Nav.NavigateTo("/login", true);
+        }
+    }
+}

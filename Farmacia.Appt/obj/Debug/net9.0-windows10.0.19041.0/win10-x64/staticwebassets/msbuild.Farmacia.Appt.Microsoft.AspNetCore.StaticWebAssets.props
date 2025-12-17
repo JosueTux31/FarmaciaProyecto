@@ -12,12 +12,12 @@
       <RelatedAsset></RelatedAsset>
       <AssetTraitName></AssetTraitName>
       <AssetTraitValue></AssetTraitValue>
-      <Fingerprint>e5tk7yf482</Fingerprint>
-      <Integrity>bhCZyC/yM2+DaFXr8z25+5MeWfXWqMJNNA4ZLAXbjjU=</Integrity>
+      <Fingerprint>ymlon6y9q2</Fingerprint>
+      <Integrity>ijKBkMfEkXctnqt6BISwChqnqVhYSfOm9jZVMIZEJhI=</Integrity>
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
       <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
-      <FileLength>3376</FileLength>
-      <LastWriteTime>Wed, 17 Dec 2025 03:13:37 GMT</LastWriteTime>
+      <FileLength>14731</FileLength>
+      <LastWriteTime>Wed, 17 Dec 2025 20:35:24 GMT</LastWriteTime>
       <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\css\app.css'))</OriginalItemSpec>
     </StaticWebAsset>
     <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\css\bootstrap\bootstrap.min.css'))">
@@ -77,7 +77,7 @@
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
       <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
       <FileLength>5481</FileLength>
-      <LastWriteTime>Wed, 17 Dec 2025 08:16:05 GMT</LastWriteTime>
+      <LastWriteTime>Wed, 17 Dec 2025 18:32:17 GMT</LastWriteTime>
       <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\Farmacia.Appt.styles.css'))</OriginalItemSpec>
     </StaticWebAsset>
     <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\index.html'))">
@@ -92,12 +92,12 @@
       <RelatedAsset></RelatedAsset>
       <AssetTraitName></AssetTraitName>
       <AssetTraitValue></AssetTraitValue>
-      <Fingerprint>ebi1jgk449</Fingerprint>
-      <Integrity>BnpvN3GcikvzDl1ghybIhhXsskA4EgnsSJHcWGcGpXY=</Integrity>
+      <Fingerprint>y7uqxuj4fh</Fingerprint>
+      <Integrity>grvF3WHsq4GrFWT4Yp8ST9ErlslM6UTS6xH9n0x270U=</Integrity>
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
       <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
-      <FileLength>859</FileLength>
-      <LastWriteTime>Wed, 17 Dec 2025 03:13:37 GMT</LastWriteTime>
+      <FileLength>980</FileLength>
+      <LastWriteTime>Wed, 17 Dec 2025 20:17:37 GMT</LastWriteTime>
       <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\index.html'))</OriginalItemSpec>
     </StaticWebAsset>
   </ItemGroup>

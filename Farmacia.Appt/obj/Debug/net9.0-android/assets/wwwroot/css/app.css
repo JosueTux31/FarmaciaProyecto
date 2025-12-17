@@ -1,45 +1,66 @@
-﻿/*#if (SampleContent)*/
+﻿/* =========================================================
+   1. ESTILOS BASE DE BLAZOR (NECESARIOS PARA FUNCIONAMIENTO)
+   ========================================================= */
+
 html, body {
-    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    font-family: 'Segoe UI', Helvetica, Arial, sans-serif;
 }
 
+/* Enlaces por defecto */
 a, .btn-link {
-    color: #006bb7;
+    color: #66fcf1; /* Ajustado a Cian para el modo oscuro */
+    text-decoration: none;
 }
 
+    a:hover {
+        color: #45a29e;
+        text-decoration: underline;
+    }
+
+/* Botones primarios */
 .btn-primary {
-    color: #fff;
-    background-color: #1b6ec2;
-    border-color: #1861ac;
+    color: #0b0c10;
+    background-color: #66fcf1; /* Botón Cian */
+    border-color: #45a29e;
+    font-weight: 600;
 }
 
+    .btn-primary:hover {
+        background-color: #45a29e;
+        border-color: #66fcf1;
+        color: #fff;
+    }
+
+/* Efectos de foco */
 .btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
-    box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+    box-shadow: 0 0 0 0.1rem #0b0c10, 0 0 0 0.25rem #45a29e;
 }
 
 .content {
     padding-top: 1.1rem;
 }
 
-/*#endif*/
 h1:focus {
     outline: none;
 }
 
+/* Validaciones (Verde/Rojo ajustados para fondo oscuro) */
 .valid.modified:not([type=checkbox]) {
     outline: 1px solid #26b050;
 }
 
 .invalid {
-    outline: 1px solid #e50000;
+    outline: 1px solid #ff4b5c; /* Rojo brillante */
 }
 
 .validation-message {
-    color: #e50000;
+    color: #ff4b5c;
 }
 
+/* UI de Errores */
 #blazor-error-ui {
-    background: lightyellow;
+    background: #ffecb3;
+    color: black;
     bottom: 0;
     box-shadow: 0 -1px 2px rgba(0, 0, 0, 0.2);
     display: none;
@@ -57,16 +78,7 @@ h1:focus {
         top: 0.5rem;
     }
 
-.blazor-error-boundary {
-    background: url(data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNTYiIGhlaWdodD0iNDkiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgeG1sbnM6eGxpbms9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGxpbmsiIG92ZXJmbG93PSJoaWRkZW4iPjxkZWZzPjxjbGlwUGF0aCBpZD0iY2xpcDAiPjxyZWN0IHg9IjIzNSIgeT0iNTEiIHdpZHRoPSI1NiIgaGVpZ2h0PSI0OSIvPjwvY2xpcFBhdGg+PC9kZWZzPjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMCkiIHRyYW5zZm9ybT0idHJhbnNsYXRlKC0yMzUgLTUxKSI+PHBhdGggZD0iTTI2My41MDYgNTFDMjY0LjcxNyA1MSAyNjUuODEzIDUxLjQ4MzcgMjY2LjYwNiA1Mi4yNjU4TDI2Ny4wNTIgNTIuNzk4NyAyNjcuNTM5IDUzLjYyODMgMjkwLjE4NSA5Mi4xODMxIDI5MC41NDUgOTIuNzk1IDI5MC42NTYgOTIuOTk2QzI5MC44NzcgOTMuNTEzIDI5MSA5NC4wODE1IDI5MSA5NC42NzgyIDI5MSA5Ny4wNjUxIDI4OS4wMzggOTkgMjg2LjYxNyA5OUwyNDAuMzgzIDk5QzIzNy45NjMgOTkgMjM2IDk3LjA2NTEgMjM2IDk0LjY3ODIgMjM2IDk0LjM3OTkgMjM2LjAzMSA5NC4wODg2IDIzNi4wODkgOTMuODA3MkwyMzYuMzM4IDkzLjAxNjIgMjM2Ljg1OCA5Mi4xMzE0IDI1OS40NzMgNTMuNjI5NCAyNTkuOTYxIDUyLjc5ODUgMjYwLjQwNyA1Mi4yNjU4QzI2MS4yIDUxLjQ4MzcgMjYyLjI5NiA1MSAyNjMuNTA2IDUxWk0yNjMuNTg2IDY2LjAxODNDMjYwLjczNyA2Ni4wMTgzIDI1OS4zMTMgNjcuMTI0NSAyNTkuMzEzIDY5LjMzNyAyNTkuMzEzIDY5LjYxMDIgMjU5LjMzMiA2OS44NjA4IDI1OS4zNzEgNzAuMDg4N0wyNjEuNzk1IDg0LjAxNjEgMjY1LjM4IDg0LjAxNjEgMjY3LjgyMSA2OS43NDc1QzI2Ny44NiA2OS43MzA5IDI2Ny44NzkgNjkuNTg3NyAyNjcuODc5IDY5LjMxNzkgMjY3Ljg3OSA2Ny4xMTgyIDI2Ni40NDggNjYuMDE4MyAyNjMuNTg2IDY2LjAxODNaTTI2My41NzYgODYuMDU0N0MyNjEuMDQ5IDg2LjA1NDcgMjU5Ljc4NiA4Ny4zMDA1IDI1OS43ODYgODkuNzkyMSAyNTkuNzg2IDkyLjI4MzcgMjYxLjA0OSA5My41Mjk1IDI2My41NzYgOTMuNTI5NSAyNjYuMTE2IDkzLjUyOTUgMjY3LjM4NyA5Mi4yODM3IDI2Ny4zODcgODkuNzkyMSAyNjcuMzg3IDg3LjMwMDUgMjY2LjExNiA4Ni4wNTQ3IDI2My41NzYgODYuMDU0N1oiIGZpbGw9IiNGRkU1MDAiIGZpbGwtcnVsZT0iZXZlbm9kZCIvPjwvZz48L3N2Zz4=) no-repeat 1rem/1.8rem, #b32121;
-    padding: 1rem 1rem 1rem 3.7rem;
-    color: white;
-}
-
-    .blazor-error-boundary::after {
-        content: "An error has occurred."
-    }
-
+/* Ajustes para iPhone (Notch) */
 .status-bar-safe-area {
     display: none;
 }
@@ -77,12 +89,536 @@ h1:focus {
         position: sticky;
         top: 0;
         height: env(safe-area-inset-top);
-        background-color: #f7f7f7;
+        background-color: #0b0c10;
         width: 100%;
         z-index: 1;
     }
+}
 
-    .flex-column, .navbar-brand {
-        padding-left: env(safe-area-inset-left);
+
+/* =========================================================
+   2. ESTILOS ULTRA MODERNOS (DARK MODE & SPACIOUS)
+   ========================================================= */
+
+/* Fondo global */
+body {
+    background-color: #0b0c10; /* Negro Profundo */
+    color: #c5c6c7; /* Texto Gris Claro */
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: #ffffff; /* Títulos Blancos */
+}
+
+/* --- BARRA DE NAVEGACIÓN --- */
+.ultra-nav {
+    background: rgba(11, 12, 16, 0.95);
+    border-bottom: 1px solid #1f2833;
+    padding: 1rem 0;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.8);
+}
+
+/* Logo */
+.brand-logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #ffffff;
+    text-decoration: none;
+    letter-spacing: 1px;
+    display: flex;
+    align-items: center;
+}
+
+    .brand-logo:hover {
+        color: #fff;
+        text-decoration: none;
+    }
+
+    .brand-logo .highlight {
+        background: linear-gradient(45deg, #66fcf1, #45a29e);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        font-weight: 800;
+    }
+
+    .brand-logo i {
+        color: #66fcf1;
+    }
+
+/* Contenedor de Enlaces */
+.nav-links-container {
+    margin-left: auto;
+}
+
+/* Items del Menú (CUADRADOS CENTRADOS) */
+.nav-item-modern {
+    color: #8892b0 !important;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 1rem;
+    /* --- AQUÍ ESTÁ LA MAGIA DEL CENTRADO --- */
+    display: flex;
+    align-items: center; /* Centrado Vertical */
+    justify-content: center; /* Centrado Horizontal (Texto al centro) */
+    min-width: 150px; /* Ancho fijo para que parezca un "cuadrito" */
+    padding: 10px 15px; /* Relleno interno */
+    margin: 0 10px; /* Separación entre botones */
+    border-radius: 12px; /* Bordes redondeados del cuadro */
+
+    position: relative;
+    transition: all 0.3s ease;
+    gap: 10px; /* Espacio entre icono y texto */
+}
+
+    /* Efectos Hover (Al pasar el mouse se ve el cuadro) */
+    .nav-item-modern:hover {
+        color: #ffffff !important;
+        background-color: rgba(255, 255, 255, 0.05); /* Fondo sutil grisáceo */
+        transform: translateY(-2px);
+        box-shadow: 0 5px 15px rgba(0,0,0,0.3); /* Sombra suave */
+    }
+
+        .nav-item-modern:hover .icon {
+            color: #66fcf1;
+        }
+
+    /* Iconos */
+    .nav-item-modern .icon {
+        font-size: 1.2rem;
+        opacity: 0.8;
+        transition: all 0.3s;
+        display: flex; /* Asegura que el icono también se centre */
+    }
+
+    /* Estado Activo (Línea Neón y Fondo) */
+    .nav-item-modern.active {
+        color: #ffffff !important;
+        background-color: rgba(102, 252, 241, 0.1); /* Fondo Cyan muy suave */
+        font-weight: 600;
+    }
+
+        .nav-item-modern.active::after {
+            /* Línea inferior brillante */
+            content: '';
+            position: absolute;
+            width: 60%; /* La línea no ocupa todo el ancho, solo el centro */
+            height: 3px;
+            bottom: 0;
+            left: 20%; /* Centramos la línea (20% izquierda + 60% ancho + 20% derecha) */
+            background: #66fcf1;
+            box-shadow: 0 0 10px #66fcf1;
+            border-radius: 10px 10px 0 0;
+        }
+
+@keyframes slideIn {
+    from {
+        width: 0;
+        opacity: 0;
+    }
+
+    to {
+        width: 100%;
+        opacity: 1;
+    }
+}
+
+/* Botón Salir */
+.btn-neon-logout {
+    background: transparent;
+    color: #ff4b5c;
+    border: 1px solid #ff4b5c;
+    padding: 6px 20px;
+    border-radius: 4px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 0.85rem;
+    transition: all 0.3s ease;
+}
+
+    .btn-neon-logout:hover {
+        background: #ff4b5c;
+        color: white;
+        box-shadow: 0 0 15px rgba(255, 75, 92, 0.4);
+        cursor: pointer;
+    }
+
+/* Móvil */
+.mobile-toggler {
+    background: none;
+    border: 1px solid #1f2833;
+    border-radius: 5px;
+    color: white;
+    font-size: 1.5rem;
+    padding: 5px 10px;
+}
+
+.mobile-menu-overlay {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: #0b0c10;
+    border-bottom: 1px solid #1f2833;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    box-shadow: 0 15px 20px rgba(0,0,0,0.5);
+    z-index: 999;
+}
+
+.mobile-link {
+    color: #c5c6c7;
+    text-decoration: none;
+    font-size: 1.1rem;
+    padding: 10px;
+    border-bottom: 1px solid #1f2833;
+}
+
+
+/* =========================================================
+   3. ADAPTACIÓN DE COMPONENTES BOOTSTRAP AL MODO OSCURO
+   (Para que las tablas y formularios no se vean blancos y feos)
+   ========================================================= */
+
+/* Tablas Oscuras */
+.table {
+    color: #c5c6c7;
+    border-color: #1f2833;
+}
+
+.table-striped > tbody > tr:nth-of-type(odd) > * {
+    background-color: #1f2833; /* Filas alternas oscuras */
+    color: #c5c6c7;
+}
+
+.table-striped > tbody > tr:nth-of-type(even) > * {
+    background-color: #0b0c10;
+    color: #c5c6c7;
+}
+
+.table-info {
+    background-color: #1f4068 !important; /* Selección azul oscuro */
+    color: #fff !important;
+}
+
+.table > :not(caption) > * > * {
+    background-color: transparent; /* Quitar fondo blanco por defecto */
+}
+
+/* Inputs y Formularios Oscuros */
+.form-control, .form-select {
+    background-color: #1f2833;
+    border: 1px solid #45a29e;
+    color: #ffffff;
+}
+
+    .form-control:focus, .form-select:focus {
+        background-color: #1f2833;
+        color: #ffffff;
+        border-color: #66fcf1;
+        box-shadow: 0 0 0 0.25rem rgba(102, 252, 241, 0.25);
+    }
+
+.form-label {
+    color: #c5c6c7;
+}
+
+/* Tarjetas (Cards) Oscuras */
+.card {
+    background-color: #1f2833;
+    border: 1px solid #0b0c10;
+}
+
+.card-body {
+    color: #c5c6c7;
+}
+
+/* =========================================================
+   4. ESTILOS ESPECÍFICOS DEL LOGIN (CYBERPUNK)
+   ========================================================= */
+
+/* Fondo que centra el contenido */
+.login-container {
+    min-height: 80vh; /* Altura para centrar verticalmente */
+    width: 100%;
+    padding: 20px;
+}
+
+/* Tarjeta de Login */
+.login-card {
+    width: 100%;
+    max-width: 400px;
+    background-color: #1f2833; /* Gris oscuro azulado */
+    border: 1px solid #2c3e50;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.6); /* Sombra profunda */
+}
+
+/* Círculo del Logo */
+.logo-circle {
+    width: 80px;
+    height: 80px;
+    background: rgba(102, 252, 241, 0.1); /* Cyan transparente */
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid #66fcf1;
+    box-shadow: 0 0 15px rgba(102, 252, 241, 0.3);
+}
+
+/* Colores de texto y fondo auxiliares */
+.text-cyan {
+    color: #66fcf1 !important;
+}
+
+.bg-dark-input {
+    background-color: #0b0c10 !important;
+}
+
+/* Inputs personalizados (Sobrescriben el default de bootstrap) */
+.login-card .form-control:focus {
+    background-color: #0b0c10 !important;
+    color: white !important;
+    border-color: #66fcf1 !important;
+    box-shadow: 0 0 0 0.25rem rgba(102, 252, 241, 0.25);
+}
+
+/* Botón Principal Cyan */
+.btn-cyan {
+    background-color: #66fcf1;
+    color: #0b0c10;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+    .btn-cyan:hover {
+        background-color: #45a29e;
+        color: white;
+        transform: translateY(-2px);
+    }
+
+.shadow-cyan:hover {
+    box-shadow: 0 0 20px rgba(102, 252, 241, 0.4);
+}
+
+/* =========================================================
+   5. ESTILOS DE GESTIÓN (MEDICAMENTOS/CLIENTES)
+   ========================================================= */
+
+/* Animación de entrada suave */
+.fade-in {
+    animation: fadeInPage 0.5s ease-out;
+}
+
+@keyframes fadeInPage {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Tarjetas Oscuras del Sistema */
+.card-dark {
+    background-color: #1f2833;
+    border-radius: 12px;
+    border: 1px solid rgba(44, 62, 80, 0.5);
+}
+
+.border-cyan {
+    border: 1px solid rgba(102, 252, 241, 0.3);
+}
+
+/* Tabla Personalizada Oscura */
+.table-dark-custom {
+    --bs-table-bg: transparent;
+    --bs-table-color: #c5c6c7;
+    --bs-table-border-color: #2c3e50;
+}
+
+    .table-dark-custom th {
+        background-color: #0b0c10;
+        color: #8892b0;
+        font-weight: 600;
+        text-transform: uppercase;
+        font-size: 0.8rem;
+        padding: 1rem 0.5rem;
+        border-bottom: 2px solid #1f4068;
+    }
+
+    .table-dark-custom td {
+        padding: 1rem 0.5rem;
+        vertical-align: middle;
+    }
+/* Efecto Hover Fila */
+.table-hover tbody tr:hover td {
+    background-color: rgba(102, 252, 241, 0.05);
+    color: white;
+    transition: background-color 0.2s ease;
+}
+/* Fila activa (editando) */
+.table-active-glow td {
+    background-color: rgba(102, 252, 241, 0.1) !important;
+    border-left: 3px solid #66fcf1;
+}
+
+/* Inputs Oscuros para Formularios de Gestión */
+.form-control-dark, .form-select-dark {
+    background-color: #0b0c10;
+    border: 1px solid #2c3e50;
+    color: white;
+    padding: 0.6rem 1rem;
+}
+
+    .form-control-dark:focus, .form-select-dark:focus {
+        background-color: #0b0c10;
+        border-color: #66fcf1;
+        box-shadow: 0 0 0 0.25rem rgba(102, 252, 241, 0.15);
+        color: white;
+    }
+
+    .form-control-dark::placeholder {
+        color: #4b5563;
+    }
+
+/* Botones y Utilidades */
+.text-cyan {
+    color: #66fcf1 !important;
+}
+
+.btn-cyan-glow {
+    background-color: #66fcf1;
+    color: #0b0c10;
+    font-weight: 600;
+    border: none;
+    border-radius: 6px;
+    padding: 0.5rem 1rem;
+    transition: all 0.3s;
+}
+
+    .btn-cyan-glow:hover {
+        background-color: #45a29e;
+        color: white;
+        box-shadow: 0 0 15px rgba(102, 252, 241, 0.4);
+        transform: translateY(-1px);
+    }
+
+.btn-icon {
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 6px;
+    transition: all 0.2s;
+}
+
+    .btn-icon:hover {
+        transform: scale(1.1);
+    }
+
+/* Animación de formulario flotante */
+.animate-up {
+    animation: slideUp 0.4s ease-out;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =========================================================
+   6. ESTILOS DE PÁGINA DE INICIO (HOME / DASHBOARD)
+   ========================================================= */
+
+/* Hero Card (Fondo con degradado sutil) */
+.hero-card {
+    background: linear-gradient(135deg, #1f2833 0%, #0b0c10 100%);
+    border-radius: 20px;
+    border: 1px solid rgba(102, 252, 241, 0.1);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.brand-text {
+    letter-spacing: -1px;
+}
+
+/* Icon Squares (Cuadros de iconos) */
+.icon-square {
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    background-color: rgba(102, 252, 241, 0.1);
+}
+
+/* Variaciones de color para iconos */
+.bg-cyan-subtle {
+    background-color: rgba(102, 252, 241, 0.1);
+}
+
+.text-cyan {
+    color: #66fcf1 !important;
+}
+
+.bg-purple-subtle {
+    background-color: rgba(187, 134, 252, 0.1);
+}
+
+.text-purple {
+    color: #bb86fc !important;
+}
+
+.bg-danger-subtle {
+    background-color: rgba(207, 102, 121, 0.1);
+}
+
+.text-danger {
+    color: #cf6679 !important;
+}
+
+/* Efecto Hover en las tarjetas */
+.hover-scale {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+    .hover-scale:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 20px rgba(102, 252, 241, 0.15);
+        border-color: rgba(102, 252, 241, 0.4);
+    }
+
+/* Animación de entrada */
+.fade-in {
+    animation: fadeIn 0.8s ease-out;
+}
+/* En archivos .css NO necesitas doble arroba, una sola funciona bien */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
     }
 }

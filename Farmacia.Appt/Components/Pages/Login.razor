@@ -3,31 +3,82 @@
 @using Farmacia.Bll.Interface
 @using Farmacia.Appt.Auth
 @using Microsoft.AspNetCore.Components.Authorization
+@using System.Security.Claims
+
 @inject IUsuarioFarmacia UsuarioSvc
-@inject AuthSession Session
+@inject IClienteFarmacia ClienteSvc
 @inject AuthenticationStateProvider AuthProvider
 @inject NavigationManager Nav
 
-<h3>Login</h3>
+<div class="login-container d-flex justify-content-center align-items-center">
 
-@if (!string.IsNullOrWhiteSpace(Error))
-{
-    <div class="alert alert-danger">@Error</div>
-}
+    <div class="card login-card p-4">
 
-<EditForm Model="Modelo" OnValidSubmit="DoLogin">
-    <DataAnnotationsValidator />
-    <ValidationSummary />
-    <div class="mb-3">
-        <label class="form-label">Id Usuario</label>
-        <InputText class="form-control" @bind-Value="Modelo.IdUsuario" />
+        <div class="text-center mb-4">
+            <div class="logo-circle mx-auto mb-3">
+                <i class="bi bi-capsule-pill fs-1 text-cyan"></i>
+            </div>
+            <h3 class="fw-bold text-white">Bienvenido</h3>
+            <p class="text-muted small">Inicia sesión en Farmacia<span class="text-cyan">Appt</span></p>
+        </div>
+
+        @if (!string.IsNullOrWhiteSpace(Error))
+        {
+            <div class="alert alert-danger d-flex align-items-center p-2 mb-3 small" role="alert">
+                <i class="bi bi-exclamation-triangle-fill me-2"></i>
+                <div>@Error</div>
+            </div>
+        }
+
+        <EditForm Model="Modelo" OnValidSubmit="DoLogin">
+            <DataAnnotationsValidator />
+
+            <div class="mb-3 position-relative">
+                <label class="form-label text-cyan small fw-bold">ID USUARIO / CÉDULA</label>
+                <div class="input-group">
+                    <span class="input-group-text bg-dark-input border-secondary text-muted">
+                        <i class="bi bi-person-fill"></i>
+                    </span>
+                    <InputText class="form-control bg-dark-input text-white border-secondary"
+                               placeholder="Ej: USR001 o Cédula"
+                               @bind-Value="Modelo.IdUsuario" />
+                </div>
+                <div class="text-danger small mt-1"><ValidationMessage For="@(() => Modelo.IdUsuario)" /></div>
+            </div>
+
+            <div class="mb-4 position-relative">
+                <label class="form-label text-cyan small fw-bold">CONTRASEÑA</label>
+                <div class="input-group">
+                    <span class="input-group-text bg-dark-input border-secondary text-muted">
+                        <i class="bi bi-lock-fill"></i>
+                    </span>
+                    <InputText class="form-control bg-dark-input text-white border-secondary"
+                               type="password"
+                               placeholder="••••••••"
+                               @bind-Value="Modelo.Password" />
+                </div>
+                <div class="text-danger small mt-1"><ValidationMessage For="@(() => Modelo.Password)" /></div>
+            </div>
+
+            <button class="btn btn-cyan w-100 py-2 fw-bold text-uppercase shadow-cyan" type="submit" disabled="@IsBusy">
+                @if (IsBusy)
+                {
+                    <span class="spinner-border spinner-border-sm me-2" role="status" aria-hidden="true"></span>
+                    <span>Verificando...</span>
+                }
+                else
+                {
+                    <span>Ingresar <i class="bi bi-arrow-right-short fs-5 align-middle"></i></span>
+                }
+            </button>
+
+        </EditForm>
+
+        <div class="text-center mt-4">
+            <small class="text-muted">¿Eres paciente? Usa tu cédula para ingresar.</small>
+        </div>
     </div>
-    <div class="mb-3">
-        <label class="form-label">Password</label>
-        <InputText class="form-control" type="password" @bind-Value="Modelo.Password" />
-    </div>
-    <button class="btn btn-primary" type="submit" disabled="@IsBusy">Entrar</button>
-</EditForm>
+</div>
 
 @code {
     private cUsuarioFarmacia Modelo = new();
@@ -41,61 +92,74 @@
 
         try
         {
-            // 1. CHIVATO: Ver qué escribiste
-            Console.WriteLine($"[LOGIN] Intentando entrar con: '{Modelo.IdUsuario}' / '{Modelo.Password}'");
-
-            // 2. Traer usuarios de la API
-            var usuarios = await UsuarioSvc.GetUsuarios();
-
-            // Validación por si la API falló y devolvió nulo o lista vacía
-            if (usuarios == null || !usuarios.Any())
-            {
-                Error = "Error de conexión: No se pudieron cargar los usuarios.";
-                Console.WriteLine("[LOGIN] ERROR: La lista de usuarios llegó vacía (Count=0).");
-                IsBusy = false;
-                return;
-            }
-
-            Console.WriteLine($"[LOGIN] Usuarios descargados de BD: {usuarios.Count}");
-
-            // 3. COMPARACIÓN ROBUSTA (Usamos Trim para borrar espacios invisibles)
-            // Aseguramos que no sea null con el operador ?. y ??
             var inputUser = Modelo.IdUsuario?.Trim();
             var inputPass = Modelo.Password?.Trim();
 
-            var found = usuarios.FirstOrDefault(u =>
+            Console.WriteLine($"[LOGIN] Buscando usuario: '{inputUser}'");
+
+            // ---------------------------------------------------------
+            // PASO 1: BUSCAR EN PERSONAL (ADMIN / EMPLEADOS)
+            // ---------------------------------------------------------
+            var usuarios = await UsuarioSvc.GetUsuarios();
+            var adminFound = usuarios?.FirstOrDefault(u =>
                 string.Equals(u.IdUsuario?.Trim(), inputUser, StringComparison.OrdinalIgnoreCase) &&
                 string.Equals(u.Password?.Trim(), inputPass, StringComparison.Ordinal)
             );
 
-            if (found == null)
+            if (adminFound != null)
             {
-                Error = "Usuario o contraseña incorrectos";
-                Console.WriteLine("[LOGIN] No hubo coincidencia.");
+                LoguearExitoso(adminFound);
+                return;
             }
-            else
+
+            // ---------------------------------------------------------
+            // PASO 2: SI NO ES ADMIN, BUSCAR EN PACIENTES (CLIENTES)
+            // ---------------------------------------------------------
+            var clientes = await ClienteSvc.GetClientes();
+            var clienteFound = clientes?.FirstOrDefault(c =>
+                string.Equals(c.Identificacion?.Trim(), inputUser, StringComparison.OrdinalIgnoreCase) &&
+                string.Equals(c.Password?.Trim(), inputPass, StringComparison.Ordinal)
+            );
+
+            if (clienteFound != null)
             {
-                Console.WriteLine("[LOGIN] ¡Éxito! Redirigiendo a Medicamentos...");
-
-                // Limpiar password por seguridad
-                found.Password = string.Empty;
-
-                // Autenticar en el sistema
-                if (AuthProvider is SimpleAuthStateProvider auth)
+                // Convertimos el cliente a un objeto genérico de sesión
+                var usuarioSesion = new cUsuarioFarmacia
                 {
-                    auth.Autenticar(found);
-                }
+                    IdUsuario = clienteFound.Identificacion,
+                    Nombre = clienteFound.Nombre,
+                    // Si el rol viene vacío, asumimos que es Cliente
+                    Role = string.IsNullOrWhiteSpace(clienteFound.Role) ? "Cliente" : clienteFound.Role,
+                    Email = clienteFound.Email
+                };
 
-                // --- AQUÍ ESTÁ EL CAMBIO DE REDIRECCIÓN ---
-                Nav.NavigateTo("/medicamentos");
+                LoguearExitoso(usuarioSesion);
+                return;
             }
+
+            // SI LLEGA AQUI, NO SE ENCONTRO EN NINGUNA
+            Error = "Credenciales incorrectas (Verifique ID/Cédula y Contraseña)";
         }
         catch (Exception ex)
         {
-            Error = $"Error técnico: {ex.Message}";
-            Console.WriteLine($"[LOGIN] Excepción: {ex}");
+            Error = $"Error de conexión: {ex.Message}";
+        }
+        finally
+        {
+            IsBusy = false;
+        }
+    }
+
+    private void LoguearExitoso(cUsuarioFarmacia user)
+    {
+        user.Password = string.Empty; // Limpieza de seguridad
+
+        if (AuthProvider is SimpleAuthStateProvider auth)
+        {
+            auth.Autenticar(user);
         }
 
-        IsBusy = false;
+        // --- AQUÍ ESTÁ EL CAMBIO QUE PEDISTE ---
+        Nav.NavigateTo("/"); // Redirige al Home
     }
 }

@@ -35,13 +35,21 @@ namespace Farmacia.Appt.Auth
 
                 // Si hay usuario, construimos la identidad
                 var u = _session.CurrentUser;
+
+                // --- CORRECCIÓN IMPORTANTE ---
+                // Limpiamos espacios en blanco del Rol para evitar errores de seguridad
+                // Ejemplo: convierte "Admin " en "Admin"
+                string roleLimpio = (u.Role ?? "User").Trim();
+
                 var claims = new List<Claim>
-        {
-            new Claim(ClaimTypes.NameIdentifier, u.IdUsuario ?? ""),
-            new Claim(ClaimTypes.Name, u.Nombre ?? "Usuario"),
-            new Claim(ClaimTypes.Email, u.Email ?? ""),
-            new Claim(ClaimTypes.Role, u.Role ?? "User")
-        };
+                {
+                    new Claim(ClaimTypes.NameIdentifier, u.IdUsuario ?? ""),
+                    new Claim(ClaimTypes.Name, u.Nombre ?? "Usuario"),
+                    new Claim(ClaimTypes.Email, u.Email ?? ""),
+                    
+                    // Usamos el rol limpio
+                    new Claim(ClaimTypes.Role, roleLimpio)
+                };
 
                 var identity = new ClaimsIdentity(claims, "CustomAuth");
                 var userPrincipal = new ClaimsPrincipal(identity);
@@ -51,7 +59,6 @@ namespace Farmacia.Appt.Auth
             catch (Exception ex)
             {
                 // SI OCURRE UN ERROR, LO ATRAPAMOS Y MOSTRAMOS EL LOGIN
-                // EN LUGAR DE QUEDARNOS PEGADOS EN "LOADING"
                 System.Diagnostics.Debug.WriteLine($"ERROR EN AUTH: {ex.Message}");
 
                 // Devolvemos anónimo para desbloquear la pantalla
@@ -59,6 +66,7 @@ namespace Farmacia.Appt.Auth
                 return Task.FromResult(new AuthenticationState(anonymous));
             }
         }
+
         public void Autenticar(cUsuarioFarmacia usuario)
         {
             _session.SetUser(usuario);

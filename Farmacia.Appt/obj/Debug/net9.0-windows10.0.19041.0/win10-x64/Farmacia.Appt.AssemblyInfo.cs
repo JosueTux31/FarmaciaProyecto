@@ -18,7 +18,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Farmacia.Appt")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+2a047229faf0a401c4813e05532fedb7a15fe058")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+41dec0bbf3bccf6eb9f09a672157ea160d332820")]
 [assembly: System.Reflection.AssemblyProductAttribute("Farmacia.Appt")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Farmacia.Appt")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

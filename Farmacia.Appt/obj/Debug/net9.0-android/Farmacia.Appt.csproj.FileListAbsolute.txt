@@ -22,10 +22,8 @@ D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-android\scopedcss\Components\
 D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-android\scopedcss\Components\Layout\NavMenu.razor.rz.scp.css
 D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-android\scopedcss\bundle\Farmacia.Appt.styles.css
 D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-android\scopedcss\projectbundle\Farmacia.Appt.bundle.scp.css
-D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-android\compressed\5kp1sr6qs9-e5tk7yf482.gz
 D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-android\compressed\qi2g5s7n65-6gzpyzhau4.gz
 D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-android\compressed\gphvlwl0pv-8inm30yfxf.gz
-D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-android\compressed\dc595sgdf6-ebi1jgk449.gz
 D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-android\compressed\8cjufeuidx-h8l8bczlfu.gz
 D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-android\compressed\jl0wjpjxfy-h8l8bczlfu.gz
 D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-android\staticwebassets.build.json
@@ -41,10 +39,8 @@ D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-android\staticwebassets.pack.
 D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-android\staticwebassets.upToDateCheck.txt
 D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-android\compressed\publish\8cjufeuidx-h8l8bczlfu.br
 D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-android\compressed\publish\jl0wjpjxfy-h8l8bczlfu.br
-D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-android\compressed\publish\5kp1sr6qs9-e5tk7yf482.br
 D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-android\compressed\publish\qi2g5s7n65-6gzpyzhau4.br
 D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-android\compressed\publish\gphvlwl0pv-8inm30yfxf.br
-D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-android\compressed\publish\dc595sgdf6-ebi1jgk449.br
 D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-android\staticwebassets.publish.json
 D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-android\staticwebassets.publish.endpoints.json
 D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-android\_CompileBindingJava.FileList.txt
@@ -1552,3 +1548,7 @@ D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-android\android\assets\x86_64
 D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-android\android\assets\x86_64\Microsoft.Extensions.Options.ConfigurationExtensions.dll
 D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-android\android\assets\arm64-v8a\Microsoft.AspNetCore.Components.Authorization.dll
 D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-android\android\assets\x86_64\Microsoft.AspNetCore.Components.Authorization.dll
+D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-android\compressed\dc595sgdf6-y7uqxuj4fh.gz
+D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-android\compressed\publish\dc595sgdf6-y7uqxuj4fh.br
+D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-android\compressed\5kp1sr6qs9-ymlon6y9q2.gz
+D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-android\compressed\publish\5kp1sr6qs9-ymlon6y9q2.br

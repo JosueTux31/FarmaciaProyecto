@@ -318,10 +318,8 @@ D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-ios\iossimulator-x64\scopedcs
 D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-ios\iossimulator-x64\scopedcss\Components\Layout\NavMenu.razor.rz.scp.css
 D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-ios\iossimulator-x64\scopedcss\bundle\Farmacia.Appt.styles.css
 D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-ios\iossimulator-x64\scopedcss\projectbundle\Farmacia.Appt.bundle.scp.css
-D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-ios\iossimulator-x64\compressed\5kp1sr6qs9-e5tk7yf482.gz
 D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-ios\iossimulator-x64\compressed\qi2g5s7n65-6gzpyzhau4.gz
 D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-ios\iossimulator-x64\compressed\gphvlwl0pv-8inm30yfxf.gz
-D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-ios\iossimulator-x64\compressed\dc595sgdf6-ebi1jgk449.gz
 D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-ios\iossimulator-x64\compressed\8cjufeuidx-h8l8bczlfu.gz
 D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-ios\iossimulator-x64\compressed\jl0wjpjxfy-h8l8bczlfu.gz
 D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-ios\iossimulator-x64\staticwebassets.build.json
@@ -337,10 +335,8 @@ D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-ios\iossimulator-x64\staticwe
 D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-ios\iossimulator-x64\staticwebassets.upToDateCheck.txt
 D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-ios\iossimulator-x64\compressed\publish\8cjufeuidx-h8l8bczlfu.br
 D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-ios\iossimulator-x64\compressed\publish\jl0wjpjxfy-h8l8bczlfu.br
-D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-ios\iossimulator-x64\compressed\publish\5kp1sr6qs9-e5tk7yf482.br
 D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-ios\iossimulator-x64\compressed\publish\qi2g5s7n65-6gzpyzhau4.br
 D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-ios\iossimulator-x64\compressed\publish\gphvlwl0pv-8inm30yfxf.br
-D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-ios\iossimulator-x64\compressed\publish\dc595sgdf6-ebi1jgk449.br
 D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-ios\iossimulator-x64\staticwebassets.publish.json
 D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-ios\iossimulator-x64\staticwebassets.publish.endpoints.json
 D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-ios\iossimulator-x64\mauiimage.inputs
@@ -401,3 +397,7 @@ D:\ProyectoFarmacia\Farmacia.Appt\bin\Debug\net9.0-ios\iossimulator-x64\Microsof
 D:\ProyectoFarmacia\Farmacia.Appt\bin\Debug\net9.0-ios\iossimulator-x64\Microsoft.Extensions.Http.dll
 D:\ProyectoFarmacia\Farmacia.Appt\bin\Debug\net9.0-ios\iossimulator-x64\Microsoft.Extensions.Options.ConfigurationExtensions.dll
 D:\ProyectoFarmacia\Farmacia.Appt\bin\Debug\net9.0-ios\iossimulator-x64\Microsoft.AspNetCore.Components.Authorization.dll
+D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-ios\iossimulator-x64\compressed\dc595sgdf6-y7uqxuj4fh.gz
+D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-ios\iossimulator-x64\compressed\publish\dc595sgdf6-y7uqxuj4fh.br
+D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-ios\iossimulator-x64\compressed\5kp1sr6qs9-ymlon6y9q2.gz
+D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-ios\iossimulator-x64\compressed\publish\5kp1sr6qs9-ymlon6y9q2.br
