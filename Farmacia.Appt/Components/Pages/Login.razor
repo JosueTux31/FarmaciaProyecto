@@ -51,10 +51,18 @@
             }
             else
             {
-                // Limpia password en memoria
+                // Limpia password en memoria por seguridad
                 found.Password = string.Empty;
-                Session.SetUser(found);
-                if (AuthProvider is SimpleAuthStateProvider sap) sap.NotifyAuthStateChanged();
+
+                // --- CAMBIO AQUÍ ---
+                // En lugar de llamar a Session.SetUser y luego notificar...
+                // Llamamos al método Autenticar de tu proveedor, que hace ambas cosas.
+
+                if (AuthProvider is SimpleAuthStateProvider auth)
+                {
+                    auth.Autenticar(found); // <--- ESTA ES LA LÍNEA MÁGICA
+                }
+
                 Nav.NavigateTo("/");
             }
         }
