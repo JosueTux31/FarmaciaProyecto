@@ -12,12 +12,12 @@
       <RelatedAsset></RelatedAsset>
       <AssetTraitName></AssetTraitName>
       <AssetTraitValue></AssetTraitValue>
-      <Fingerprint>ymlon6y9q2</Fingerprint>
-      <Integrity>ijKBkMfEkXctnqt6BISwChqnqVhYSfOm9jZVMIZEJhI=</Integrity>
+      <Fingerprint>qf6kks4ov0</Fingerprint>
+      <Integrity>at5FL3a4JSP5FcX+H68RlLU+NlGX7uWSeSS2RLawnjc=</Integrity>
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
       <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
-      <FileLength>14731</FileLength>
-      <LastWriteTime>Wed, 17 Dec 2025 20:35:24 GMT</LastWriteTime>
+      <FileLength>14593</FileLength>
+      <LastWriteTime>Wed, 17 Dec 2025 21:22:25 GMT</LastWriteTime>
       <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\css\app.css'))</OriginalItemSpec>
     </StaticWebAsset>
     <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\css\bootstrap\bootstrap.min.css'))">

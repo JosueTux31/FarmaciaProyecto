@@ -1550,5 +1550,5 @@ D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-android\android\assets\arm64-
 D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-android\android\assets\x86_64\Microsoft.AspNetCore.Components.Authorization.dll
 D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-android\compressed\dc595sgdf6-y7uqxuj4fh.gz
 D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-android\compressed\publish\dc595sgdf6-y7uqxuj4fh.br
-D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-android\compressed\5kp1sr6qs9-ymlon6y9q2.gz
-D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-android\compressed\publish\5kp1sr6qs9-ymlon6y9q2.br
+D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-android\compressed\5kp1sr6qs9-qf6kks4ov0.gz
+D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-android\compressed\publish\5kp1sr6qs9-qf6kks4ov0.br

@@ -36,7 +36,6 @@ namespace Farmacia.Appt.Auth
                 // Si hay usuario, construimos la identidad
                 var u = _session.CurrentUser;
 
-                // --- CORRECCIÓN IMPORTANTE ---
                 // Limpiamos espacios en blanco del Rol para evitar errores de seguridad
                 // Ejemplo: convierte "Admin " en "Admin"
                 string roleLimpio = (u.Role ?? "User").Trim();

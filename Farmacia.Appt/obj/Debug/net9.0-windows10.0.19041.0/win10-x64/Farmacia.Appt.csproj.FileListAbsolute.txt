@@ -627,5 +627,5 @@ D:\ProyectoFarmacia\Farmacia.Appt\bin\Debug\net9.0-windows10.0.19041.0\win10-x64
 D:\ProyectoFarmacia\Farmacia.Appt\bin\Debug\net9.0-windows10.0.19041.0\win10-x64\Microsoft.AspNetCore.Components.Authorization.dll
 D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-windows10.0.19041.0\win10-x64\compressed\dc595sgdf6-y7uqxuj4fh.gz
 D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-windows10.0.19041.0\win10-x64\compressed\publish\dc595sgdf6-y7uqxuj4fh.br
-D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-windows10.0.19041.0\win10-x64\compressed\5kp1sr6qs9-ymlon6y9q2.gz
-D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-windows10.0.19041.0\win10-x64\compressed\publish\5kp1sr6qs9-ymlon6y9q2.br
+D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-windows10.0.19041.0\win10-x64\compressed\5kp1sr6qs9-qf6kks4ov0.gz
+D:\ProyectoFarmacia\Farmacia.Appt\obj\Debug\net9.0-windows10.0.19041.0\win10-x64\compressed\publish\5kp1sr6qs9-qf6kks4ov0.br

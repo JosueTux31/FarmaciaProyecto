@@ -330,7 +330,7 @@
         await CargarClientes();
     }
 
-    // --- LÓGICA DE PRIVACIDAD INCLUIDA (IMPORTANTE) ---
+   
     private async Task CargarClientes()
     {
         ErrorClientes = string.Empty;
@@ -341,9 +341,8 @@
             var user = authState.User;
             var todos = await ClienteService.GetClientes();
 
-            // --- CORRECCIÓN AQUÍ ---
-            // Antes solo decía: if (user.IsInRole("Admin"))
-            // Ahora permitimos Admin O Usuario (u otros roles de empleados)
+            
+  
             if (user.IsInRole("Admin") || user.IsInRole("Usuario") || user.IsInRole("Empleado"))
             {
                 // Es personal de la farmacia: VE TODO
@@ -399,18 +398,15 @@
         try
         {
             bool ok = string.IsNullOrWhiteSpace(ModeloCliente.Identificacion)
-                ? await ClienteService.InsertarCliente(ModeloCliente) // Esto dependerá de tu lógica de ID, normalmente el ID no es vacío si es manual
+                ? await ClienteService.InsertarCliente(ModeloCliente) 
                 : await ClienteService.ActualizarCliente(ModeloCliente);
 
-            // NOTA: Como el ID es manual (Cédula), usualmente siempre se usa Insertar si no existe, o Actualizar si existe.
-            // Aquí asumimos que si estabas editando (IsEditClienteVisible se activó con datos) es actualizar.
-            // Para simplificar, intentaremos Actualizar si ya existía en la lista visualmente, o Insertar.
+           
+         
 
-            // Corrección simple para tu flujo:
-            // Si estábamos creando uno nuevo, llamamos insertar.
+   
             var existe = ClientesLista.Any(c => c.Identificacion == ModeloCliente.Identificacion);
 
-            // Si estamos en modo "Nuevo" (aunque el ID lo ponga el usuario)
             if (!existe)
                 ok = await ClienteService.InsertarCliente(ModeloCliente);
             else
@@ -518,11 +514,9 @@
         ErrorMeds = string.Empty;
         try
         {
-            // Asumiendo que IdMedicamento 0 significa nuevo registro en la tabla relacional
-            // Ojo: En tablas intermedias a veces la lógica es distinta, pero mantenemos tu estructura.
+           
             bool ok = await ClienteMedService.InsertarClienteMedicamento(ModeloMed);
-            // Nota: Usualmente las tablas N:M no tienen "Update" a menos que cambies la dosis.
-            // Si tienes un método ActualizarClienteMedicamento úsalo aquí.
+        
 
             if (ok && ClienteSeleccionado is not null)
             {

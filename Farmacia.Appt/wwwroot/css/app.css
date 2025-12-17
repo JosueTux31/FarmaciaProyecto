@@ -1,5 +1,5 @@
 ﻿/* =========================================================
-   1. ESTILOS BASE DE BLAZOR (NECESARIOS PARA FUNCIONAMIENTO)
+   1. ESTILOS BASE DE BLAZOR 
    ========================================================= */
 
 html, body {
@@ -97,7 +97,7 @@ h1:focus {
 
 
 /* =========================================================
-   2. ESTILOS ULTRA MODERNOS (DARK MODE & SPACIOUS)
+   2. ESTILOS ULTRA MODERNOS 
    ========================================================= */
 
 /* Fondo global */
@@ -337,7 +337,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 /* =========================================================
-   4. ESTILOS ESPECÍFICOS DEL LOGIN (CYBERPUNK)
+   4. ESTILOS ESPECÍFICOS DEL LOGIN
    ========================================================= */
 
 /* Fondo que centra el contenido */
@@ -610,7 +610,7 @@ h1, h2, h3, h4, h5, h6 {
 .fade-in {
     animation: fadeIn 0.8s ease-out;
 }
-/* En archivos .css NO necesitas doble arroba, una sola funciona bien */
+
 @keyframes fadeIn {
     from {
         opacity: 0;
