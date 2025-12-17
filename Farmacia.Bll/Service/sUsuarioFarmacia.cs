@@ -20,17 +20,36 @@ namespace Farmacia.Bll.Service
             try
             {
                 var mapi = new cApiUrl();
+                // 1. IMPRIMIR LA URL EXACTA PARA VER SI ESTÁ BIEN
                 urlApi = mapi.getWebApiUrl().Trim() + "api/usuariofarmacia/getusuarios";
+                System.Diagnostics.Debug.WriteLine($"[API] Intentando conectar a: {urlApi}");
+
                 using var httpClient = new HttpClient();
+
+                // Aumentar el tiempo de espera por si la red es lenta
+                httpClient.Timeout = TimeSpan.FromSeconds(10);
+
                 var respuesta = await httpClient.GetAsync(urlApi);
+
                 if (respuesta.IsSuccessStatusCode)
                 {
-                    return await respuesta.Content.ReadFromJsonAsync<List<cUsuarioFarmacia>>() ?? new List<cUsuarioFarmacia>();
+                    // 2. VER SI LLEGARON DATOS
+                    var lista = await respuesta.Content.ReadFromJsonAsync<List<cUsuarioFarmacia>>();
+                    System.Diagnostics.Debug.WriteLine($"[API] Éxito. Usuarios descargados: {lista?.Count ?? 0}");
+                    return lista ?? new List<cUsuarioFarmacia>();
                 }
-                return new List<cUsuarioFarmacia>();
+                else
+                {
+                    // 3. SI EL SERVIDOR RESPONDE ERROR (404, 500, etc)
+                    System.Diagnostics.Debug.WriteLine($"[API] Error del Servidor: {respuesta.StatusCode}");
+                    return new List<cUsuarioFarmacia>();
+                }
             }
-            catch
+            catch (Exception ex)
             {
+                // 4. AQUÍ ESTÁ TU PROBLEMA: EL ERROR REAL SE ESTABA OCULTANDO
+                System.Diagnostics.Debug.WriteLine($"[API] EXCEPCIÓN CRÍTICA: {ex.Message}");
+                // IMPORTANTE: Si es Android, suele ser "Connection refused" (URL mal) o SSL.
                 return new List<cUsuarioFarmacia>();
             }
         }

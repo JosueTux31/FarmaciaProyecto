@@ -30,7 +30,7 @@
 </EditForm>
 
 @code {
-    private cUsuarioFarmacia Modelo = new(); // IdUsuario y Password
+    private cUsuarioFarmacia Modelo = new();
     private bool IsBusy = false;
     private string Error = string.Empty;
 
@@ -38,38 +38,64 @@
     {
         Error = string.Empty;
         IsBusy = true;
+
         try
         {
+            // 1. CHIVATO: Ver qué escribiste
+            Console.WriteLine($"[LOGIN] Intentando entrar con: '{Modelo.IdUsuario}' / '{Modelo.Password}'");
+
+            // 2. Traer usuarios de la API
             var usuarios = await UsuarioSvc.GetUsuarios();
+
+            // Validación por si la API falló y devolvió nulo o lista vacía
+            if (usuarios == null || !usuarios.Any())
+            {
+                Error = "Error de conexión: No se pudieron cargar los usuarios.";
+                Console.WriteLine("[LOGIN] ERROR: La lista de usuarios llegó vacía (Count=0).");
+                IsBusy = false;
+                return;
+            }
+
+            Console.WriteLine($"[LOGIN] Usuarios descargados de BD: {usuarios.Count}");
+
+            // 3. COMPARACIÓN ROBUSTA (Usamos Trim para borrar espacios invisibles)
+            // Aseguramos que no sea null con el operador ?. y ??
+            var inputUser = Modelo.IdUsuario?.Trim();
+            var inputPass = Modelo.Password?.Trim();
+
             var found = usuarios.FirstOrDefault(u =>
-                u.IdUsuario.Equals(Modelo.IdUsuario ?? string.Empty, StringComparison.OrdinalIgnoreCase) &&
-                u.Password == Modelo.Password);
+                string.Equals(u.IdUsuario?.Trim(), inputUser, StringComparison.OrdinalIgnoreCase) &&
+                string.Equals(u.Password?.Trim(), inputPass, StringComparison.Ordinal)
+            );
 
             if (found == null)
             {
-                Error = "Credenciales inválidas";
+                Error = "Usuario o contraseña incorrectos";
+                Console.WriteLine("[LOGIN] No hubo coincidencia.");
             }
             else
             {
-                // Limpia password en memoria por seguridad
+                Console.WriteLine("[LOGIN] ¡Éxito! Redirigiendo a Medicamentos...");
+
+                // Limpiar password por seguridad
                 found.Password = string.Empty;
 
-                // --- CAMBIO AQUÍ ---
-                // En lugar de llamar a Session.SetUser y luego notificar...
-                // Llamamos al método Autenticar de tu proveedor, que hace ambas cosas.
-
+                // Autenticar en el sistema
                 if (AuthProvider is SimpleAuthStateProvider auth)
                 {
-                    auth.Autenticar(found); // <--- ESTA ES LA LÍNEA MÁGICA
+                    auth.Autenticar(found);
                 }
 
-                Nav.NavigateTo("/");
+                // --- AQUÍ ESTÁ EL CAMBIO DE REDIRECCIÓN ---
+                Nav.NavigateTo("/medicamentos");
             }
         }
         catch (Exception ex)
         {
-            Error = $"Error al autenticar: {ex.Message}";
+            Error = $"Error técnico: {ex.Message}";
+            Console.WriteLine($"[LOGIN] Excepción: {ex}");
         }
+
         IsBusy = false;
     }
 }
