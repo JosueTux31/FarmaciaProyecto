@@ -1,0 +1,699 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ProyectoFarmacia\\Farmacia.Bll\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{22184437-91A1-47B0-9C82-EC3484646C15}|..\\Farmacia.Appt\\Farmacia.Appt.csproj|d:\\proyectofarmacia\\farmacia.appt\\components\\routes.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22184437-91A1-47B0-9C82-EC3484646C15}|..\\Farmacia.Appt\\Farmacia.Appt.csproj|d:\\proyectofarmacia\\farmacia.appt\\components\\pages\\counter.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22184437-91A1-47B0-9C82-EC3484646C15}|..\\Farmacia.Appt\\Farmacia.Appt.csproj|d:\\proyectofarmacia\\farmacia.appt\\farmacia.appt.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22184437-91A1-47B0-9C82-EC3484646C15}|..\\Farmacia.Appt\\Farmacia.Appt.csproj|d:\\proyectofarmacia\\farmacia.appt\\components\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22184437-91A1-47B0-9C82-EC3484646C15}|..\\Farmacia.Appt\\Farmacia.Appt.csproj|d:\\proyectofarmacia\\farmacia.appt\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22184437-91A1-47B0-9C82-EC3484646C15}|..\\Farmacia.Appt\\Farmacia.Appt.csproj|d:\\proyectofarmacia\\farmacia.appt\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22184437-91A1-47B0-9C82-EC3484646C15}|..\\Farmacia.Appt\\Farmacia.Appt.csproj|d:\\proyectofarmacia\\farmacia.appt\\components\\pages\\login.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22184437-91A1-47B0-9C82-EC3484646C15}|..\\Farmacia.Appt\\Farmacia.Appt.csproj|d:\\proyectofarmacia\\farmacia.appt\\components\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22184437-91A1-47B0-9C82-EC3484646C15}|..\\Farmacia.Appt\\Farmacia.Appt.csproj|d:\\proyectofarmacia\\farmacia.appt\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22184437-91A1-47B0-9C82-EC3484646C15}|..\\Farmacia.Appt\\Farmacia.Appt.csproj|d:\\proyectofarmacia\\farmacia.appt\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22184437-91A1-47B0-9C82-EC3484646C15}|..\\Farmacia.Appt\\Farmacia.Appt.csproj|d:\\proyectofarmacia\\farmacia.appt\\auth\\simpleauthstateprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22184437-91A1-47B0-9C82-EC3484646C15}|..\\Farmacia.Appt\\Farmacia.Appt.csproj|d:\\proyectofarmacia\\farmacia.appt\\auth\\authsession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{237BA25E-83B2-4F4F-AB50-0FE49278B455}|Farmacia.Bll.csproj|d:\\proyectofarmacia\\farmacia.bll\\service\\susuariofarmacia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{237BA25E-83B2-4F4F-AB50-0FE49278B455}|Farmacia.Bll.csproj|solutionrelative:service\\susuariofarmacia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABCF7403-D25A-4FB6-BAF5-777DC0A9B556}|..\\Farmacia.Share\\Farmacia.Share.csproj|d:\\proyectofarmacia\\farmacia.share\\model\\cusuariofarmacia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABCF7403-D25A-4FB6-BAF5-777DC0A9B556}|..\\Farmacia.Share\\Farmacia.Share.csproj|d:\\proyectofarmacia\\farmacia.share\\service\\dsusuariofarmacia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{237BA25E-83B2-4F4F-AB50-0FE49278B455}|Farmacia.Bll.csproj|d:\\proyectofarmacia\\farmacia.bll\\interface\\iusuariofarmacia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{237BA25E-83B2-4F4F-AB50-0FE49278B455}|Farmacia.Bll.csproj|solutionrelative:interface\\iusuariofarmacia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F2D6437-98B5-4B1F-AC8B-6C1700C4F1E2}|..\\Farmacia.WebApi\\Farmacia.WebApi.csproj|d:\\proyectofarmacia\\farmacia.webapi\\controllers\\clientemedicamentocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22184437-91A1-47B0-9C82-EC3484646C15}|..\\Farmacia.Appt\\Farmacia.Appt.csproj|d:\\proyectofarmacia\\farmacia.appt\\components\\pages\\clientes.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{237BA25E-83B2-4F4F-AB50-0FE49278B455}|Farmacia.Bll.csproj|d:\\proyectofarmacia\\farmacia.bll\\service\\sclientefarmacia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{237BA25E-83B2-4F4F-AB50-0FE49278B455}|Farmacia.Bll.csproj|solutionrelative:service\\sclientefarmacia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABCF7403-D25A-4FB6-BAF5-777DC0A9B556}|..\\Farmacia.Share\\Farmacia.Share.csproj|d:\\proyectofarmacia\\farmacia.share\\model\\cclientemedicamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABCF7403-D25A-4FB6-BAF5-777DC0A9B556}|..\\Farmacia.Share\\Farmacia.Share.csproj|d:\\proyectofarmacia\\farmacia.share\\model\\cclientefarmacia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{237BA25E-83B2-4F4F-AB50-0FE49278B455}|Farmacia.Bll.csproj|d:\\proyectofarmacia\\farmacia.bll\\service\\sclientemedicamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{237BA25E-83B2-4F4F-AB50-0FE49278B455}|Farmacia.Bll.csproj|solutionrelative:service\\sclientemedicamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{237BA25E-83B2-4F4F-AB50-0FE49278B455}|Farmacia.Bll.csproj|d:\\proyectofarmacia\\farmacia.bll\\model\\capiurl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{237BA25E-83B2-4F4F-AB50-0FE49278B455}|Farmacia.Bll.csproj|solutionrelative:model\\capiurl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F2D6437-98B5-4B1F-AC8B-6C1700C4F1E2}|..\\Farmacia.WebApi\\Farmacia.WebApi.csproj|d:\\proyectofarmacia\\farmacia.webapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F2D6437-98B5-4B1F-AC8B-6C1700C4F1E2}|..\\Farmacia.WebApi\\Farmacia.WebApi.csproj|d:\\proyectofarmacia\\farmacia.webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22184437-91A1-47B0-9C82-EC3484646C15}|..\\Farmacia.Appt\\Farmacia.Appt.csproj|d:\\proyectofarmacia\\farmacia.appt\\components\\pages\\medicamentos.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22184437-91A1-47B0-9C82-EC3484646C15}|..\\Farmacia.Appt\\Farmacia.Appt.csproj|d:\\proyectofarmacia\\farmacia.appt\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22184437-91A1-47B0-9C82-EC3484646C15}|..\\Farmacia.Appt\\Farmacia.Appt.csproj|d:\\proyectofarmacia\\farmacia.appt\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{237BA25E-83B2-4F4F-AB50-0FE49278B455}|Farmacia.Bll.csproj|d:\\proyectofarmacia\\farmacia.bll\\service\\smedicamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{237BA25E-83B2-4F4F-AB50-0FE49278B455}|Farmacia.Bll.csproj|solutionrelative:service\\smedicamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABCF7403-D25A-4FB6-BAF5-777DC0A9B556}|..\\Farmacia.Share\\Farmacia.Share.csproj|d:\\proyectofarmacia\\farmacia.share\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\dotnet\\packs\\Microsoft.Android.Sdk.Windows\\35.0.78\\targets\\Microsoft.Android.Sdk.AssemblyResolution.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F2D6437-98B5-4B1F-AC8B-6C1700C4F1E2}|..\\Farmacia.WebApi\\Farmacia.WebApi.csproj|d:\\proyectofarmacia\\farmacia.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F2D6437-98B5-4B1F-AC8B-6C1700C4F1E2}|..\\Farmacia.WebApi\\Farmacia.WebApi.csproj|d:\\proyectofarmacia\\farmacia.webapi\\controllers\\clientefarmaciacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F2D6437-98B5-4B1F-AC8B-6C1700C4F1E2}|..\\Farmacia.WebApi\\Farmacia.WebApi.csproj|d:\\proyectofarmacia\\farmacia.webapi\\controllers\\medicamentocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F2D6437-98B5-4B1F-AC8B-6C1700C4F1E2}|..\\Farmacia.WebApi\\Farmacia.WebApi.csproj|d:\\proyectofarmacia\\farmacia.webapi\\controllers\\usuariofarmaciacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{237BA25E-83B2-4F4F-AB50-0FE49278B455}|Farmacia.Bll.csproj|d:\\proyectofarmacia\\farmacia.bll\\interface\\iclientemedicamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{237BA25E-83B2-4F4F-AB50-0FE49278B455}|Farmacia.Bll.csproj|solutionrelative:interface\\iclientemedicamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{237BA25E-83B2-4F4F-AB50-0FE49278B455}|Farmacia.Bll.csproj|d:\\proyectofarmacia\\farmacia.bll\\interface\\iclientefarmacia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{237BA25E-83B2-4F4F-AB50-0FE49278B455}|Farmacia.Bll.csproj|solutionrelative:interface\\iclientefarmacia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{237BA25E-83B2-4F4F-AB50-0FE49278B455}|Farmacia.Bll.csproj|d:\\proyectofarmacia\\farmacia.bll\\interface\\imedicamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{237BA25E-83B2-4F4F-AB50-0FE49278B455}|Farmacia.Bll.csproj|solutionrelative:interface\\imedicamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABCF7403-D25A-4FB6-BAF5-777DC0A9B556}|..\\Farmacia.Share\\Farmacia.Share.csproj|d:\\proyectofarmacia\\farmacia.share\\service\\dsmedicamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABCF7403-D25A-4FB6-BAF5-777DC0A9B556}|..\\Farmacia.Share\\Farmacia.Share.csproj|d:\\proyectofarmacia\\farmacia.share\\service\\dsclientemedicamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABCF7403-D25A-4FB6-BAF5-777DC0A9B556}|..\\Farmacia.Share\\Farmacia.Share.csproj|d:\\proyectofarmacia\\farmacia.share\\service\\dsclientefarmacia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABCF7403-D25A-4FB6-BAF5-777DC0A9B556}|..\\Farmacia.Share\\Farmacia.Share.csproj|d:\\proyectofarmacia\\farmacia.share\\model\\cmedicamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABCF7403-D25A-4FB6-BAF5-777DC0A9B556}|..\\Farmacia.Share\\Farmacia.Share.csproj|d:\\proyectofarmacia\\farmacia.share\\model\\dbconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 202,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainLayout.razor",
+              "DocumentMoniker": "D:\\ProyectoFarmacia\\Farmacia.Appt\\Components\\Layout\\MainLayout.razor",
+              "RelativeDocumentMoniker": "..\\Farmacia.Appt\\Components\\Layout\\MainLayout.razor",
+              "ToolTip": "D:\\ProyectoFarmacia\\Farmacia.Appt\\Components\\Layout\\MainLayout.razor",
+              "RelativeToolTip": "..\\Farmacia.Appt\\Components\\Layout\\MainLayout.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T08:04:24.166Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Farmacia.Appt.csproj",
+              "DocumentMoniker": "D:\\ProyectoFarmacia\\Farmacia.Appt\\Farmacia.Appt.csproj",
+              "RelativeDocumentMoniker": "..\\Farmacia.Appt\\Farmacia.Appt.csproj",
+              "ToolTip": "D:\\ProyectoFarmacia\\Farmacia.Appt\\Farmacia.Appt.csproj",
+              "RelativeToolTip": "..\\Farmacia.Appt\\Farmacia.Appt.csproj",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-17T03:47:41.74Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Routes.razor",
+              "DocumentMoniker": "D:\\ProyectoFarmacia\\Farmacia.Appt\\Components\\Routes.razor",
+              "RelativeDocumentMoniker": "..\\Farmacia.Appt\\Components\\Routes.razor",
+              "ToolTip": "D:\\ProyectoFarmacia\\Farmacia.Appt\\Components\\Routes.razor",
+              "RelativeToolTip": "..\\Farmacia.Appt\\Components\\Routes.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T08:18:29.775Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "D:\\ProyectoFarmacia\\Farmacia.Appt\\Components\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "..\\Farmacia.Appt\\Components\\Layout\\NavMenu.razor",
+              "ToolTip": "D:\\ProyectoFarmacia\\Farmacia.Appt\\Components\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "..\\Farmacia.Appt\\Components\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T03:31:47.401Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Counter.razor",
+              "DocumentMoniker": "D:\\ProyectoFarmacia\\Farmacia.Appt\\Components\\Pages\\Counter.razor",
+              "RelativeDocumentMoniker": "..\\Farmacia.Appt\\Components\\Pages\\Counter.razor",
+              "ToolTip": "D:\\ProyectoFarmacia\\Farmacia.Appt\\Components\\Pages\\Counter.razor",
+              "RelativeToolTip": "..\\Farmacia.Appt\\Components\\Pages\\Counter.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T08:15:43.074Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Home.razor",
+              "DocumentMoniker": "D:\\ProyectoFarmacia\\Farmacia.Appt\\Components\\Pages\\Home.razor",
+              "RelativeDocumentMoniker": "..\\Farmacia.Appt\\Components\\Pages\\Home.razor",
+              "ToolTip": "D:\\ProyectoFarmacia\\Farmacia.Appt\\Components\\Pages\\Home.razor",
+              "RelativeToolTip": "..\\Farmacia.Appt\\Components\\Pages\\Home.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T03:13:40.697Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Login.razor",
+              "DocumentMoniker": "D:\\ProyectoFarmacia\\Farmacia.Appt\\Components\\Pages\\Login.razor",
+              "RelativeDocumentMoniker": "..\\Farmacia.Appt\\Components\\Pages\\Login.razor",
+              "ToolTip": "D:\\ProyectoFarmacia\\Farmacia.Appt\\Components\\Pages\\Login.razor",
+              "RelativeToolTip": "..\\Farmacia.Appt\\Components\\Pages\\Login.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T08:00:49.863Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_Imports.razor",
+              "DocumentMoniker": "D:\\ProyectoFarmacia\\Farmacia.Appt\\Components\\_Imports.razor",
+              "RelativeDocumentMoniker": "..\\Farmacia.Appt\\Components\\_Imports.razor",
+              "ToolTip": "D:\\ProyectoFarmacia\\Farmacia.Appt\\Components\\_Imports.razor",
+              "RelativeToolTip": "..\\Farmacia.Appt\\Components\\_Imports.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T04:23:00.384Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "D:\\ProyectoFarmacia\\Farmacia.Appt\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "..\\Farmacia.Appt\\MauiProgram.cs",
+              "ToolTip": "D:\\ProyectoFarmacia\\Farmacia.Appt\\MauiProgram.cs",
+              "RelativeToolTip": "..\\Farmacia.Appt\\MauiProgram.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T03:14:15.303Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "App.xaml",
+              "DocumentMoniker": "D:\\ProyectoFarmacia\\Farmacia.Appt\\App.xaml",
+              "RelativeDocumentMoniker": "..\\Farmacia.Appt\\App.xaml",
+              "ToolTip": "D:\\ProyectoFarmacia\\Farmacia.Appt\\App.xaml",
+              "RelativeToolTip": "..\\Farmacia.Appt\\App.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-17T07:59:06.731Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SimpleAuthStateProvider.cs",
+              "DocumentMoniker": "D:\\ProyectoFarmacia\\Farmacia.Appt\\Auth\\SimpleAuthStateProvider.cs",
+              "RelativeDocumentMoniker": "..\\Farmacia.Appt\\Auth\\SimpleAuthStateProvider.cs",
+              "ToolTip": "D:\\ProyectoFarmacia\\Farmacia.Appt\\Auth\\SimpleAuthStateProvider.cs",
+              "RelativeToolTip": "..\\Farmacia.Appt\\Auth\\SimpleAuthStateProvider.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T07:52:08.614Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AuthSession.cs",
+              "DocumentMoniker": "D:\\ProyectoFarmacia\\Farmacia.Appt\\Auth\\AuthSession.cs",
+              "RelativeDocumentMoniker": "..\\Farmacia.Appt\\Auth\\AuthSession.cs",
+              "ToolTip": "D:\\ProyectoFarmacia\\Farmacia.Appt\\Auth\\AuthSession.cs",
+              "RelativeToolTip": "..\\Farmacia.Appt\\Auth\\AuthSession.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T07:51:34.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IUsuarioFarmacia.cs",
+              "DocumentMoniker": "D:\\ProyectoFarmacia\\Farmacia.Bll\\Interface\\IUsuarioFarmacia.cs",
+              "RelativeDocumentMoniker": "Interface\\IUsuarioFarmacia.cs",
+              "ToolTip": "D:\\ProyectoFarmacia\\Farmacia.Bll\\Interface\\IUsuarioFarmacia.cs",
+              "RelativeToolTip": "Interface\\IUsuarioFarmacia.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T21:16:34.754Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "sUsuarioFarmacia.cs",
+              "DocumentMoniker": "D:\\ProyectoFarmacia\\Farmacia.Bll\\Service\\sUsuarioFarmacia.cs",
+              "RelativeDocumentMoniker": "Service\\sUsuarioFarmacia.cs",
+              "ToolTip": "D:\\ProyectoFarmacia\\Farmacia.Bll\\Service\\sUsuarioFarmacia.cs",
+              "RelativeToolTip": "Service\\sUsuarioFarmacia.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAswFkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T21:20:45.894Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "cUsuarioFarmacia.cs",
+              "DocumentMoniker": "D:\\ProyectoFarmacia\\Farmacia.Share\\Model\\cUsuarioFarmacia.cs",
+              "RelativeDocumentMoniker": "..\\Farmacia.Share\\Model\\cUsuarioFarmacia.cs",
+              "ToolTip": "D:\\ProyectoFarmacia\\Farmacia.Share\\Model\\cUsuarioFarmacia.cs",
+              "RelativeToolTip": "..\\Farmacia.Share\\Model\\cUsuarioFarmacia.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T20:57:21.59Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "dsUsuarioFarmacia.cs",
+              "DocumentMoniker": "D:\\ProyectoFarmacia\\Farmacia.Share\\Service\\dsUsuarioFarmacia.cs",
+              "RelativeDocumentMoniker": "..\\Farmacia.Share\\Service\\dsUsuarioFarmacia.cs",
+              "ToolTip": "D:\\ProyectoFarmacia\\Farmacia.Share\\Service\\dsUsuarioFarmacia.cs",
+              "RelativeToolTip": "..\\Farmacia.Share\\Service\\dsUsuarioFarmacia.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAswFsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T20:58:06.445Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ClienteMedicamentoController.cs",
+              "DocumentMoniker": "D:\\ProyectoFarmacia\\Farmacia.WebApi\\Controllers\\ClienteMedicamentoController.cs",
+              "RelativeDocumentMoniker": "..\\Farmacia.WebApi\\Controllers\\ClienteMedicamentoController.cs",
+              "ToolTip": "D:\\ProyectoFarmacia\\Farmacia.WebApi\\Controllers\\ClienteMedicamentoController.cs",
+              "RelativeToolTip": "..\\Farmacia.WebApi\\Controllers\\ClienteMedicamentoController.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAswFEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T21:37:41.356Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "sClienteFarmacia.cs",
+              "DocumentMoniker": "D:\\ProyectoFarmacia\\Farmacia.Bll\\Service\\sClienteFarmacia.cs",
+              "RelativeDocumentMoniker": "Service\\sClienteFarmacia.cs",
+              "ToolTip": "D:\\ProyectoFarmacia\\Farmacia.Bll\\Service\\sClienteFarmacia.cs",
+              "RelativeToolTip": "Service\\sClienteFarmacia.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAswFkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T21:21:53.566Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Clientes.razor",
+              "DocumentMoniker": "D:\\ProyectoFarmacia\\Farmacia.Appt\\Components\\Pages\\Clientes.razor",
+              "RelativeDocumentMoniker": "..\\Farmacia.Appt\\Components\\Pages\\Clientes.razor",
+              "ToolTip": "D:\\ProyectoFarmacia\\Farmacia.Appt\\Components\\Pages\\Clientes.razor",
+              "RelativeToolTip": "..\\Farmacia.Appt\\Components\\Pages\\Clientes.razor",
+              "ViewState": "AgIAAHUBAAAAAAAAAAAIwJgBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T07:30:29.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "cClienteMedicamento.cs",
+              "DocumentMoniker": "D:\\ProyectoFarmacia\\Farmacia.Share\\Model\\cClienteMedicamento.cs",
+              "RelativeDocumentMoniker": "..\\Farmacia.Share\\Model\\cClienteMedicamento.cs",
+              "ToolTip": "D:\\ProyectoFarmacia\\Farmacia.Share\\Model\\cClienteMedicamento.cs",
+              "RelativeToolTip": "..\\Farmacia.Share\\Model\\cClienteMedicamento.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T21:07:24.792Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "cClienteFarmacia.cs",
+              "DocumentMoniker": "D:\\ProyectoFarmacia\\Farmacia.Share\\Model\\cClienteFarmacia.cs",
+              "RelativeDocumentMoniker": "..\\Farmacia.Share\\Model\\cClienteFarmacia.cs",
+              "ToolTip": "D:\\ProyectoFarmacia\\Farmacia.Share\\Model\\cClienteFarmacia.cs",
+              "RelativeToolTip": "..\\Farmacia.Share\\Model\\cClienteFarmacia.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T21:06:19.912Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "sClienteMedicamento.cs",
+              "DocumentMoniker": "D:\\ProyectoFarmacia\\Farmacia.Bll\\Service\\sClienteMedicamento.cs",
+              "RelativeDocumentMoniker": "Service\\sClienteMedicamento.cs",
+              "ToolTip": "D:\\ProyectoFarmacia\\Farmacia.Bll\\Service\\sClienteMedicamento.cs",
+              "RelativeToolTip": "Service\\sClienteMedicamento.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAswFkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T21:22:23.432Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\ProyectoFarmacia\\Farmacia.WebApi\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "..\\Farmacia.WebApi\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\ProyectoFarmacia\\Farmacia.WebApi\\Properties\\launchSettings.json",
+              "RelativeToolTip": "..\\Farmacia.WebApi\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-17T07:21:05.2Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "cApiUrl.cs",
+              "DocumentMoniker": "D:\\ProyectoFarmacia\\Farmacia.Bll\\Model\\cApiUrl.cs",
+              "RelativeDocumentMoniker": "Model\\cApiUrl.cs",
+              "ToolTip": "D:\\ProyectoFarmacia\\Farmacia.Bll\\Model\\cApiUrl.cs",
+              "RelativeToolTip": "Model\\cApiUrl.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T21:20:06.754Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\ProyectoFarmacia\\Farmacia.WebApi\\appsettings.json",
+              "RelativeDocumentMoniker": "..\\Farmacia.WebApi\\appsettings.json",
+              "ToolTip": "D:\\ProyectoFarmacia\\Farmacia.WebApi\\appsettings.json",
+              "RelativeToolTip": "..\\Farmacia.WebApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-17T07:21:01.51Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Medicamentos.razor",
+              "DocumentMoniker": "D:\\ProyectoFarmacia\\Farmacia.Appt\\Components\\Pages\\Medicamentos.razor",
+              "RelativeDocumentMoniker": "..\\Farmacia.Appt\\Components\\Pages\\Medicamentos.razor",
+              "ToolTip": "D:\\ProyectoFarmacia\\Farmacia.Appt\\Components\\Pages\\Medicamentos.razor",
+              "RelativeToolTip": "..\\Farmacia.Appt\\Components\\Pages\\Medicamentos.razor",
+              "ViewState": "AgIAAH0AAAAAAAAAAAAowMgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T03:29:09.467Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "D:\\ProyectoFarmacia\\Farmacia.Appt\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "..\\Farmacia.Appt\\MainPage.xaml.cs",
+              "ToolTip": "D:\\ProyectoFarmacia\\Farmacia.Appt\\MainPage.xaml.cs",
+              "RelativeToolTip": "..\\Farmacia.Appt\\MainPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T03:14:18.191Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "D:\\ProyectoFarmacia\\Farmacia.Appt\\App.xaml.cs",
+              "RelativeDocumentMoniker": "..\\Farmacia.Appt\\App.xaml.cs",
+              "ToolTip": "D:\\ProyectoFarmacia\\Farmacia.Appt\\App.xaml.cs",
+              "RelativeToolTip": "..\\Farmacia.Appt\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T03:14:20.214Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "sMedicamento.cs",
+              "DocumentMoniker": "D:\\ProyectoFarmacia\\Farmacia.Bll\\Service\\sMedicamento.cs",
+              "RelativeDocumentMoniker": "Service\\sMedicamento.cs",
+              "ToolTip": "D:\\ProyectoFarmacia\\Farmacia.Bll\\Service\\sMedicamento.cs",
+              "RelativeToolTip": "Service\\sMedicamento.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T21:21:27.92Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\ProyectoFarmacia\\Farmacia.Share\\Class1.cs",
+              "RelativeDocumentMoniker": "..\\Farmacia.Share\\Class1.cs",
+              "ToolTip": "D:\\ProyectoFarmacia\\Farmacia.Share\\Class1.cs",
+              "RelativeToolTip": "..\\Farmacia.Share\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T20:46:12.857Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Microsoft.Android.Sdk.AssemblyResolution.targets",
+              "DocumentMoniker": "C:\\Program Files\\dotnet\\packs\\Microsoft.Android.Sdk.Windows\\35.0.78\\targets\\Microsoft.Android.Sdk.AssemblyResolution.targets",
+              "ToolTip": "C:\\Program Files\\dotnet\\packs\\Microsoft.Android.Sdk.Windows\\35.0.78\\targets\\Microsoft.Android.Sdk.AssemblyResolution.targets",
+              "ViewState": "AgIAAIEAAAAAAAAAAAAtwIMAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-12-17T02:10:06.332Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\ProyectoFarmacia\\Farmacia.WebApi\\Program.cs",
+              "RelativeDocumentMoniker": "..\\Farmacia.WebApi\\Program.cs",
+              "ToolTip": "D:\\ProyectoFarmacia\\Farmacia.WebApi\\Program.cs",
+              "RelativeToolTip": "..\\Farmacia.WebApi\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T21:37:59.998Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ClienteFarmaciaController.cs",
+              "DocumentMoniker": "D:\\ProyectoFarmacia\\Farmacia.WebApi\\Controllers\\ClienteFarmaciaController.cs",
+              "RelativeDocumentMoniker": "..\\Farmacia.WebApi\\Controllers\\ClienteFarmaciaController.cs",
+              "ToolTip": "D:\\ProyectoFarmacia\\Farmacia.WebApi\\Controllers\\ClienteFarmaciaController.cs",
+              "RelativeToolTip": "..\\Farmacia.WebApi\\Controllers\\ClienteFarmaciaController.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAgwFEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T21:37:10.969Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "MedicamentoController.cs",
+              "DocumentMoniker": "D:\\ProyectoFarmacia\\Farmacia.WebApi\\Controllers\\MedicamentoController.cs",
+              "RelativeDocumentMoniker": "..\\Farmacia.WebApi\\Controllers\\MedicamentoController.cs",
+              "ToolTip": "D:\\ProyectoFarmacia\\Farmacia.WebApi\\Controllers\\MedicamentoController.cs",
+              "RelativeToolTip": "..\\Farmacia.WebApi\\Controllers\\MedicamentoController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T21:36:36.826Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "UsuarioFarmaciaController.cs",
+              "DocumentMoniker": "D:\\ProyectoFarmacia\\Farmacia.WebApi\\Controllers\\UsuarioFarmaciaController.cs",
+              "RelativeDocumentMoniker": "..\\Farmacia.WebApi\\Controllers\\UsuarioFarmaciaController.cs",
+              "ToolTip": "D:\\ProyectoFarmacia\\Farmacia.WebApi\\Controllers\\UsuarioFarmaciaController.cs",
+              "RelativeToolTip": "..\\Farmacia.WebApi\\Controllers\\UsuarioFarmaciaController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T21:36:02.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "IClienteMedicamento.cs",
+              "DocumentMoniker": "D:\\ProyectoFarmacia\\Farmacia.Bll\\Interface\\IClienteMedicamento.cs",
+              "RelativeDocumentMoniker": "Interface\\IClienteMedicamento.cs",
+              "ToolTip": "D:\\ProyectoFarmacia\\Farmacia.Bll\\Interface\\IClienteMedicamento.cs",
+              "RelativeToolTip": "Interface\\IClienteMedicamento.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T21:18:24.672Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "IClienteFarmacia.cs",
+              "DocumentMoniker": "D:\\ProyectoFarmacia\\Farmacia.Bll\\Interface\\IClienteFarmacia.cs",
+              "RelativeDocumentMoniker": "Interface\\IClienteFarmacia.cs",
+              "ToolTip": "D:\\ProyectoFarmacia\\Farmacia.Bll\\Interface\\IClienteFarmacia.cs",
+              "RelativeToolTip": "Interface\\IClienteFarmacia.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T21:17:58.069Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "IMedicamento.cs",
+              "DocumentMoniker": "D:\\ProyectoFarmacia\\Farmacia.Bll\\Interface\\IMedicamento.cs",
+              "RelativeDocumentMoniker": "Interface\\IMedicamento.cs",
+              "ToolTip": "D:\\ProyectoFarmacia\\Farmacia.Bll\\Interface\\IMedicamento.cs",
+              "RelativeToolTip": "Interface\\IMedicamento.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T21:17:11.52Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "dsClienteMedicamento.cs",
+              "DocumentMoniker": "D:\\ProyectoFarmacia\\Farmacia.Share\\Service\\dsClienteMedicamento.cs",
+              "RelativeDocumentMoniker": "..\\Farmacia.Share\\Service\\dsClienteMedicamento.cs",
+              "ToolTip": "D:\\ProyectoFarmacia\\Farmacia.Share\\Service\\dsClienteMedicamento.cs",
+              "RelativeToolTip": "..\\Farmacia.Share\\Service\\dsClienteMedicamento.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAwwFcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T21:07:56.946Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "dsMedicamento.cs",
+              "DocumentMoniker": "D:\\ProyectoFarmacia\\Farmacia.Share\\Service\\dsMedicamento.cs",
+              "RelativeDocumentMoniker": "..\\Farmacia.Share\\Service\\dsMedicamento.cs",
+              "ToolTip": "D:\\ProyectoFarmacia\\Farmacia.Share\\Service\\dsMedicamento.cs",
+              "RelativeToolTip": "..\\Farmacia.Share\\Service\\dsMedicamento.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAmwFoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T21:05:32.291Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "dsClienteFarmacia.cs",
+              "DocumentMoniker": "D:\\ProyectoFarmacia\\Farmacia.Share\\Service\\dsClienteFarmacia.cs",
+              "RelativeDocumentMoniker": "..\\Farmacia.Share\\Service\\dsClienteFarmacia.cs",
+              "ToolTip": "D:\\ProyectoFarmacia\\Farmacia.Share\\Service\\dsClienteFarmacia.cs",
+              "RelativeToolTip": "..\\Farmacia.Share\\Service\\dsClienteFarmacia.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAmwF4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T21:07:00.404Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "cMedicamento.cs",
+              "DocumentMoniker": "D:\\ProyectoFarmacia\\Farmacia.Share\\Model\\cMedicamento.cs",
+              "RelativeDocumentMoniker": "..\\Farmacia.Share\\Model\\cMedicamento.cs",
+              "ToolTip": "D:\\ProyectoFarmacia\\Farmacia.Share\\Model\\cMedicamento.cs",
+              "RelativeToolTip": "..\\Farmacia.Share\\Model\\cMedicamento.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T21:04:54.314Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "dbConnection.cs",
+              "DocumentMoniker": "D:\\ProyectoFarmacia\\Farmacia.Share\\Model\\dbConnection.cs",
+              "RelativeDocumentMoniker": "..\\Farmacia.Share\\Model\\dbConnection.cs",
+              "ToolTip": "D:\\ProyectoFarmacia\\Farmacia.Share\\Model\\dbConnection.cs",
+              "RelativeToolTip": "..\\Farmacia.Share\\Model\\dbConnection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T21:00:14.085Z"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 278,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

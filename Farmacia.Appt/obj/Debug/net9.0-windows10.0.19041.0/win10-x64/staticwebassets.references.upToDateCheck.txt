@@ -1,0 +1,3 @@
+D:\ProyectoFarmacia\Farmacia.WebApi\obj\Debug\net9.0\staticwebassets.build.json
+D:\ProyectoFarmacia\Farmacia.WebApi\obj\Debug\net9.0\staticwebassets.build.json
+D:\ProyectoFarmacia\Farmacia.WebApi\obj\Debug\net9.0\staticwebassets.build.json

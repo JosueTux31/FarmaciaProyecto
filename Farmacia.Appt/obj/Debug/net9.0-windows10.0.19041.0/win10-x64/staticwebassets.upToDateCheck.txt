@@ -1,0 +1,8 @@
+D:\ProyectoFarmacia\Farmacia.Appt\wwwroot\css\app.css
+D:\ProyectoFarmacia\Farmacia.Appt\wwwroot\index.html
+D:\ProyectoFarmacia\Farmacia.Appt\wwwroot\css\bootstrap\bootstrap.min.css.map
+D:\ProyectoFarmacia\Farmacia.Appt\wwwroot\css\bootstrap\bootstrap.min.css
+wwwroot\css\app.css
+wwwroot\css\bootstrap\bootstrap.min.css
+wwwroot\css\bootstrap\bootstrap.min.css.map
+wwwroot\index.html

@@ -1,0 +1,45 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\ProyectoFarmacia\\Farmacia.Appt\\obj\\Debug\\net9.0-android\\scopedcss\\bundle\\Farmacia.Appt.styles.css",
+      "PackagePath": "staticwebassets\\Farmacia.Appt.styles.css"
+    },
+    {
+      "Id": "D:\\ProyectoFarmacia\\Farmacia.Appt\\wwwroot\\css\\app.css",
+      "PackagePath": "staticwebassets\\css\\app.css"
+    },
+    {
+      "Id": "D:\\ProyectoFarmacia\\Farmacia.Appt\\wwwroot\\css\\bootstrap\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\css\\bootstrap\\bootstrap.min.css"
+    },
+    {
+      "Id": "D:\\ProyectoFarmacia\\Farmacia.Appt\\wwwroot\\css\\bootstrap\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\css\\bootstrap\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "D:\\ProyectoFarmacia\\Farmacia.Appt\\wwwroot\\index.html",
+      "PackagePath": "staticwebassets\\index.html"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-android\\staticwebassets\\msbuild.Farmacia.Appt.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-android\\staticwebassets\\msbuild.Farmacia.Appt.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-android\\staticwebassets\\msbuild.build.Farmacia.Appt.props",
+      "PackagePath": "build\\Farmacia.Appt.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-android\\staticwebassets\\msbuild.buildMultiTargeting.Farmacia.Appt.props",
+      "PackagePath": "buildMultiTargeting\\Farmacia.Appt.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-android\\staticwebassets\\msbuild.buildTransitive.Farmacia.Appt.props",
+      "PackagePath": "buildTransitive\\Farmacia.Appt.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

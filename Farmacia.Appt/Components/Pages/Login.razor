@@ -1,0 +1,67 @@
+﻿@page "/login"
+@using Farmacia.Share.Model
+@using Farmacia.Bll.Interface
+@using Farmacia.Appt.Auth
+@using Microsoft.AspNetCore.Components.Authorization
+@inject IUsuarioFarmacia UsuarioSvc
+@inject AuthSession Session
+@inject AuthenticationStateProvider AuthProvider
+@inject NavigationManager Nav
+
+<h3>Login</h3>
+
+@if (!string.IsNullOrWhiteSpace(Error))
+{
+    <div class="alert alert-danger">@Error</div>
+}
+
+<EditForm Model="Modelo" OnValidSubmit="DoLogin">
+    <DataAnnotationsValidator />
+    <ValidationSummary />
+    <div class="mb-3">
+        <label class="form-label">Id Usuario</label>
+        <InputText class="form-control" @bind-Value="Modelo.IdUsuario" />
+    </div>
+    <div class="mb-3">
+        <label class="form-label">Password</label>
+        <InputText class="form-control" type="password" @bind-Value="Modelo.Password" />
+    </div>
+    <button class="btn btn-primary" type="submit" disabled="@IsBusy">Entrar</button>
+</EditForm>
+
+@code {
+    private cUsuarioFarmacia Modelo = new(); // IdUsuario y Password
+    private bool IsBusy = false;
+    private string Error = string.Empty;
+
+    private async Task DoLogin()
+    {
+        Error = string.Empty;
+        IsBusy = true;
+        try
+        {
+            var usuarios = await UsuarioSvc.GetUsuarios();
+            var found = usuarios.FirstOrDefault(u =>
+                u.IdUsuario.Equals(Modelo.IdUsuario ?? string.Empty, StringComparison.OrdinalIgnoreCase) &&
+                u.Password == Modelo.Password);
+
+            if (found == null)
+            {
+                Error = "Credenciales inválidas";
+            }
+            else
+            {
+                // Limpia password en memoria
+                found.Password = string.Empty;
+                Session.SetUser(found);
+                if (AuthProvider is SimpleAuthStateProvider sap) sap.NotifyAuthStateChanged();
+                Nav.NavigateTo("/");
+            }
+        }
+        catch (Exception ex)
+        {
+            Error = $"Error al autenticar: {ex.Message}";
+        }
+        IsBusy = false;
+    }
+}

@@ -1,0 +1,201 @@
+﻿@page "/medicamentos"
+@using Microsoft.AspNetCore.Components.Forms
+@using Farmacia.Share.Model
+@using Farmacia.Bll.Interface
+@inject IMedicamento MedicamentoService
+
+<h3>Medicamentos</h3>
+
+@if (!string.IsNullOrWhiteSpace(Error))
+{
+    <div class="alert alert-danger">@Error</div>
+}
+
+<button class="btn btn-primary mb-2" @onclick="NuevoMedicamento">Nuevo</button>
+
+@if (IsLoading)
+{
+    <p>Cargando...</p>
+}
+else
+{
+    <table class="table table-striped table-sm">
+        <thead>
+            <tr>
+                <th>Id</th>
+                <th>Descripción</th>
+                <th>Presentación</th>
+                <th>Marca</th>
+                <th>Estado</th>
+                <th>Indicaciones</th>
+                <th style="width: 160px;"></th>
+            </tr>
+        </thead>
+        <tbody>
+            @if (ListaMedicamentos?.Count == 0)
+            {
+                <tr><td colspan="7">Sin registros</td></tr>
+            }
+            else
+            {
+                @foreach (var m in ListaMedicamentos)
+                {
+                    <tr class="@(m.IdMedicamento == Modelo.IdMedicamento ? "table-info" : string.Empty)">
+                        <td>@m.IdMedicamento</td>
+                        <td>@m.Descripcion</td>
+                        <td>@m.Presentacion</td>
+                        <td>@m.Marca</td>
+                        <td>@m.Estado</td>
+                        <td>@m.Indicaciones</td>
+                        <td>
+                            <button class="btn btn-sm btn-secondary me-1" @onclick="() => Editar(m)">Editar</button>
+                            <button class="btn btn-sm btn-danger" @onclick="() => ConfirmarEliminar(m)">Eliminar</button>
+                        </td>
+                    </tr>
+                }
+            }
+        </tbody>
+    </table>
+}
+
+@if (IsEditVisible)
+{
+    <EditForm Model="Modelo" OnValidSubmit="Guardar">
+        <DataAnnotationsValidator />
+        <ValidationSummary />
+        <div class="card mt-3">
+            <div class="card-body">
+                <div class="mb-2">
+                    <label class="form-label">Descripción</label>
+                    <InputText class="form-control" @bind-Value="Modelo.Descripcion" />
+                </div>
+                <div class="mb-2">
+                    <label class="form-label">Presentación</label>
+                    <InputSelect class="form-select" @bind-Value="Modelo.Presentacion">
+                        <option value="">-- seleccione --</option>
+                        <option>Pastilla</option>
+                        <option>Jarabe</option>
+                        <option>Inyectable</option>
+                        <option>Shot</option>
+                        <option>Ampollas</option>
+                    </InputSelect>
+                </div>
+                <div class="mb-2">
+                    <label class="form-label">Marca</label>
+                    <InputText class="form-control" @bind-Value="Modelo.Marca" />
+                </div>
+                <div class="mb-2">
+                    <label class="form-label">Estado</label>
+                    <InputSelect class="form-select" @bind-Value="Modelo.Estado">
+                        <option value="">-- seleccione --</option>
+                        <option>Activo</option>
+                        <option>Inactivo</option>
+                    </InputSelect>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Indicaciones</label>
+                    <InputTextArea class="form-control" @bind-Value="Modelo.Indicaciones" rows="3" />
+                </div>
+                <button type="submit" class="btn btn-success me-2">Guardar</button>
+                <button type="button" class="btn btn-outline-secondary" @onclick="Cancelar">Cancelar</button>
+            </div>
+        </div>
+    </EditForm>
+}
+
+@code {
+    private List<cMedicamento> ListaMedicamentos = new();
+    private cMedicamento Modelo = new();
+    private bool IsLoading = true;
+    private bool IsEditVisible = false;
+    private string Error = string.Empty;
+
+    protected override async Task OnInitializedAsync()
+    {
+        await Cargar();
+    }
+
+    private async Task Cargar()
+    {
+        Error = string.Empty;
+        IsLoading = true;
+        try
+        {
+            ListaMedicamentos = await MedicamentoService.GetMedicamentos();
+        }
+        catch (Exception ex)
+        {
+            Error = $"Error cargando datos: {ex.Message}";
+        }
+        IsLoading = false;
+    }
+
+    private void NuevoMedicamento()
+    {
+        Modelo = new cMedicamento();
+        IsEditVisible = true;
+    }
+
+    private void Editar(cMedicamento med)
+    {
+        Modelo = new cMedicamento
+        {
+            IdMedicamento = med.IdMedicamento,
+            Descripcion = med.Descripcion,
+            Presentacion = med.Presentacion,
+            Marca = med.Marca,
+            Estado = med.Estado,
+            Indicaciones = med.Indicaciones
+        };
+        IsEditVisible = true;
+    }
+
+    private async Task Guardar()
+    {
+        Error = string.Empty;
+        try
+        {
+            bool ok = Modelo.IdMedicamento == 0
+                ? await MedicamentoService.InsertarMedicamento(Modelo)
+                : await MedicamentoService.ActualizarMedicamento(Modelo);
+
+            if (ok)
+            {
+                IsEditVisible = false;
+                await Cargar();
+            }
+            else
+            {
+                Error = "No se pudo guardar el medicamento.";
+            }
+        }
+        catch (Exception ex)
+        {
+            Error = $"Error guardando: {ex.Message}";
+        }
+    }
+
+    private async Task ConfirmarEliminar(cMedicamento med)
+    {
+        if (med.IdMedicamento == 0) return;
+
+        try
+        {
+            var ok = await MedicamentoService.EliminarMedicamento(med.IdMedicamento);
+            if (ok)
+                await Cargar();
+            else
+                Error = "No se pudo eliminar el medicamento.";
+        }
+        catch (Exception ex)
+        {
+            Error = $"Error eliminando: {ex.Message}";
+        }
+    }
+
+    private void Cancelar()
+    {
+        IsEditVisible = false;
+        Modelo = new cMedicamento();
+    }
+}

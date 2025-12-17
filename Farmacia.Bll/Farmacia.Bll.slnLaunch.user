@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Nuevo perfil",
+    "Projects": [
+      {
+        "Path": "..\\Farmacia.WebApi\\Farmacia.WebApi.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "..\\Farmacia.Appt\\Farmacia.Appt.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

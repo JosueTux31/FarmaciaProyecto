@@ -1,0 +1,12 @@
+D:\ProyectoFarmacia\Farmacia.Share\bin\Debug\net9.0\Farmacia.Share.deps.json
+D:\ProyectoFarmacia\Farmacia.Share\bin\Debug\net9.0\Farmacia.Share.dll
+D:\ProyectoFarmacia\Farmacia.Share\bin\Debug\net9.0\Farmacia.Share.pdb
+D:\ProyectoFarmacia\Farmacia.Share\obj\Debug\net9.0\Farmacia.Share.csproj.AssemblyReference.cache
+D:\ProyectoFarmacia\Farmacia.Share\obj\Debug\net9.0\Farmacia.Share.GeneratedMSBuildEditorConfig.editorconfig
+D:\ProyectoFarmacia\Farmacia.Share\obj\Debug\net9.0\Farmacia.Share.AssemblyInfoInputs.cache
+D:\ProyectoFarmacia\Farmacia.Share\obj\Debug\net9.0\Farmacia.Share.AssemblyInfo.cs
+D:\ProyectoFarmacia\Farmacia.Share\obj\Debug\net9.0\Farmacia.Share.csproj.CoreCompileInputs.cache
+D:\ProyectoFarmacia\Farmacia.Share\obj\Debug\net9.0\Farmacia.Share.dll
+D:\ProyectoFarmacia\Farmacia.Share\obj\Debug\net9.0\refint\Farmacia.Share.dll
+D:\ProyectoFarmacia\Farmacia.Share\obj\Debug\net9.0\Farmacia.Share.pdb
+D:\ProyectoFarmacia\Farmacia.Share\obj\Debug\net9.0\ref\Farmacia.Share.dll

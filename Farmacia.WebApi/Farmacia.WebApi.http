@@ -1,0 +1,6 @@
+@Farmacia.WebApi_HostAddress = http://localhost:5026
+
+GET {{Farmacia.WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
